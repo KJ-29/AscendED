@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registration Successful | AscendED</title>
+
+    <link rel="stylesheet" href="../css/registration.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <a href="index.html">
+
+            AscendED
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<section class="main">
+
+    <div class="card">
+
+        <div class="success-img">
+    <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Success">
+</div>
+
+
+
+        <p class="tag">
+
+            REGISTRATION SUCCESSFUL
+
+        </p>
+
+
+
+        <h1>
+
+            Welcome to AscendED!
+
+        </h1>
+
+
+
+        <p class="sub">
+
+            Your account has been created successfully. Your unique AscendED Student ID has been generated. Please save it safely, as you'll use it to log in to your account.
+
+        </p>
+
+
+
+        <div class="details">
+
+            <div class="item">
+
+                <span>
+
+                    Enrollment Number
+
+                </span>
+
+                <strong id="enrollmentNo">
+
+    Loading...
+
+</strong>
+
+            </div>
+
+
+
+            <div class="item">
+
+                <span>
+
+                    AscendED Student ID
+
+                </span>
+
+                <strong class="sid" id="studentId">
+
+                    ST10248
+
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="note">
+
+            <h3>
+
+                Important
+
+            </h3>
+
+            <p>
+
+                Please note down your Student ID. You will need your <b>Student ID</b> and <b>Password</b> whenever you log in to AscendED.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="btns">
+
+            <a href="login.html" class="login">
+
+                Go to Login
+
+            </a>
+
+        </div>
+
+
+
+        <a href="index.html" class="back">
+
+            ← Back to Home
+
+        </a>
+
+    </div>
+
+</section>
+
+</body>
+
+<script>
+
+document.getElementById("studentId").innerText =
+localStorage.getItem("studentId");
+
+document.getElementById("enrollmentNo").innerText =
+localStorage.getItem("enrollmentNo");
+
+</script>
+
+</html>

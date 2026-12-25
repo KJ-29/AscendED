@@ -1,0 +1,838 @@
+/* ================= GOOGLE FONT ================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Manrope',sans-serif;
+}
+
+:root{
+
+    --primary:#1E3A8A;
+    --primary-dark:#163170;
+    --primary-light:#EEF4FF;
+
+    --bg:#F6F8FC;
+    --card:#FFFFFF;
+
+    --text:#1F2937;
+    --grey:#6B7280;
+
+    --border:#E5E7EB;
+
+    --shadow:0 8px 20px rgba(15,23,42,.05);
+
+}
+
+body{
+
+    background:var(--bg);
+    color:var(--text);
+
+}
+
+
+/* ================= LAYOUT ================= */
+
+.container{
+
+    display:flex;
+    min-height:100vh;
+
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+
+    width:245px;
+    height:100vh;
+
+    position:fixed;
+    left:0;
+    top:0;
+
+    background:#fff;
+
+    border-right:1px solid var(--border);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:20px 18px;
+
+}
+
+.logo{
+
+    margin-bottom:26px;
+
+}
+
+.logo h2{
+
+    font-size:26px;
+    font-weight:800;
+
+    color:var(--primary);
+
+}
+
+.sidebar nav{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:3px;
+
+}
+
+.sidebar nav a{
+
+    text-decoration:none;
+
+    color:var(--grey);
+
+    padding:9px 14px;
+
+    border-radius:10px;
+
+    font-size:14px;
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.sidebar nav a:hover{
+
+    background:var(--primary-light);
+    color:var(--primary);
+
+}
+
+.sidebar nav a.active{
+
+    background:var(--primary);
+    color:#fff;
+
+}
+
+.logout{
+
+    text-decoration:none;
+
+    text-align:center;
+
+    padding:10px;
+
+    background:#F3F4F6;
+
+    border-radius:10px;
+
+    color:#444;
+
+    font-size:14px;
+    font-weight:700;
+
+}
+
+.logout:hover{
+
+    background:#E5E7EB;
+
+}
+
+
+/* ================= CONTENT ================= */
+
+.content{
+
+    flex:1;
+
+    margin-left:245px;
+
+    padding:20px;
+
+}
+
+
+/* ================= TOPBAR ================= */
+
+.topbar{
+
+    margin-bottom:16px;
+
+}
+
+.topbar h1{
+
+    font-size:27px;
+
+    margin-bottom:4px;
+
+}
+
+.topbar p{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+}
+
+
+/* ================= FILTER BAR ================= */
+
+.toolbar{
+
+    background:#fff;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr;
+
+    gap:12px;
+
+    margin-bottom:16px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.toolbar input,
+.toolbar select{
+
+    padding:10px 12px;
+
+    border:1px solid var(--border);
+
+    border-radius:8px;
+
+    font-size:13px;
+
+    outline:none;
+
+}
+
+.toolbar input:focus,
+.toolbar select:focus{
+
+    border-color:var(--primary);
+
+}
+
+/* ================= REVIEW TABLE ================= */
+
+.review-table{
+
+    background:#fff;
+
+    border-radius:14px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    margin-bottom:16px;
+
+}
+
+.table-head{
+
+    display:grid;
+
+    grid-template-columns:2.3fr 1fr .8fr 1fr 1fr 1.6fr;
+
+    padding:14px 18px;
+
+    background:#F8FAFC;
+
+    border-bottom:1px solid var(--border);
+
+    font-size:12px;
+
+    font-weight:700;
+
+    color:var(--grey);
+
+}
+
+.table-row{
+
+    display:grid;
+
+    grid-template-columns:2.3fr 1fr .8fr 1fr 1fr 1.6fr;
+
+    align-items:center;
+
+    padding:14px 18px;
+
+    border-bottom:1px solid var(--border);
+
+    transition:.25s;
+
+}
+
+.table-row:last-child{
+
+    border-bottom:none;
+
+}
+
+.table-row:hover{
+
+    background:#FAFBFD;
+
+}
+
+
+/* ================= STUDENT INFO ================= */
+
+/* .student-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.student-info img{
+
+    width:46px;
+    height:46px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.student-info h4{
+
+    font-size:14px;
+
+    margin-bottom:3px;
+
+}
+
+.student-info p{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+} */
+
+/* ================= DYNAMIC REVIEW CARDS ================= */
+
+#reviewsContainer {
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+}
+
+
+.review-card {
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 14px;
+
+    padding: 22px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+
+    transition: 0.3s ease;
+
+}
+
+
+.review-card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+.review-card h3 {
+
+    font-size: 16px;
+
+    color: #111827;
+
+    font-weight: 700;
+
+}
+
+
+.review-card p {
+
+    font-size: 14px;
+
+    color: #6b7280;
+
+}
+
+
+.review-card strong {
+
+    color: #16a34a;
+
+}
+
+
+/* Feedback box */
+
+.review-card textarea {
+
+    width: 100%;
+
+    min-height: 90px;
+
+    resize: vertical;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    border: 1px solid #d1d5db;
+
+    font-family: Manrope, sans-serif;
+
+    font-size: 14px;
+
+    outline: none;
+
+}
+
+
+.review-card textarea:focus {
+
+    border-color: #2563eb;
+
+}
+
+
+/* Button */
+
+.review-card button {
+
+    width: fit-content;
+
+    padding: 10px 18px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+
+.review-card button:hover {
+
+    background: #1d4ed8;
+
+}
+
+.review-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+.status{
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    background:#fef3c7;
+
+    color:#92400e;
+
+    font-size:12px;
+
+    font-weight:600;
+
+}
+
+/* ================= ATS SCORE ================= */
+
+.score{
+
+    display:inline-block;
+
+    padding:5px 10px;
+
+    background:var(--primary-light);
+
+    color:var(--primary);
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    font-weight:700;
+
+}
+
+
+/* ================= STATUS ================= */
+
+.status{
+
+    display:inline-block;
+
+    padding:5px 10px;
+
+    border-radius:20px;
+
+    font-size:11px;
+
+    font-weight:700;
+
+}
+
+.pending{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+.reviewing{
+
+    background:#DBEAFE;
+
+    color:#1D4ED8;
+
+}
+
+.completed{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+
+/* ================= ACTIONS ================= */
+
+.actions{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+.actions button{
+
+    padding:7px 12px;
+
+    border:1px solid var(--border);
+
+    background:#fff;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.primary-btn{
+
+    background:var(--primary) !important;
+
+    color:#fff;
+
+    border:none !important;
+
+}
+
+.primary-btn:hover{
+
+    background:var(--primary-dark) !important;
+
+}
+
+.actions button:not(.primary-btn):hover{
+
+    background:var(--primary-light);
+
+    color:var(--primary);
+
+}
+
+/* ================= SUMMARY CARDS ================= */
+
+.summary-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:16px;
+
+    margin-bottom:16px;
+
+}
+
+.summary-card{
+
+    background:#fff;
+
+    border:1px solid var(--border);
+
+    border-radius:14px;
+
+    padding:16px;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s;
+
+}
+
+.summary-card:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.summary-card h3{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+    font-weight:600;
+
+    margin-bottom:6px;
+
+}
+
+.summary-card h2{
+
+    font-size:24px;
+
+    color:var(--primary);
+
+    margin-bottom:4px;
+
+    font-weight:800;
+
+}
+
+.summary-card p{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+}
+
+
+/* ================= PAGINATION ================= */
+
+.pagination{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:8px;
+
+    margin-top:6px;
+
+}
+
+.page-btn{
+
+    min-width:36px;
+
+    height:36px;
+
+    border:1px solid var(--border);
+
+    background:#fff;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.page-btn:hover{
+
+    background:var(--primary-light);
+
+    color:var(--primary);
+
+}
+
+.page-btn.active{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-color:var(--primary);
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .summary-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:1000px){
+
+    .toolbar{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .review-table{
+        width:100%;
+        max-width:100%;
+        overflow:hidden;
+    }
+
+    .table-head,
+    .table-row{
+        min-width:0;
+    }
+
+    .content{
+        min-width:0;
+    }
+
+    .review-card{
+        width:100%;
+        max-width:100%;
+        min-width:0;
+        box-sizing:border-box;
+    }
+
+    .review-card textarea{
+        width:100%;
+        max-width:100%;
+        box-sizing:border-box;
+    }
+}
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        width:220px;
+
+    }
+
+    .content{
+
+        margin-left:220px;
+
+    }
+
+    .summary-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .content{
+
+        margin-left:0;
+
+        padding:16px;
+
+    }
+
+    .toolbar{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .topbar h1{
+
+        font-size:24px;
+
+    }
+
+}
+

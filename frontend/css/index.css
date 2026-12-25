@@ -1,0 +1,957 @@
+/* ================= GOOGLE FONT ================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+
+/* ================= RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Manrope', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #F8FAFC;
+    color: #111827;
+}
+
+
+/* ================= VARIABLES ================= */
+
+:root {
+
+    --blue: #2563EB;
+    --blue2: #1D4ED8;
+
+    --white: #ffffff;
+
+    --light: #EFF6FF;
+
+    --text: #111827;
+
+    --grey: #6B7280;
+
+    --border: #E5E7EB;
+
+}
+
+
+
+/* ================= LINKS ================= */
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+
+
+/* ================= HEADER ================= */
+
+header{
+
+    width:100%;
+    height:80px;
+
+    padding:0 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#fff;
+
+    border-bottom:1px solid var(--border);
+
+    position:sticky;
+    top:0;
+    z-index:999;
+
+}
+
+
+
+/* ================= LOGO ================= */
+
+.logo h2 {
+
+    font-size: 30px;
+
+    color: var(--blue);
+
+    font-weight: 800;
+
+    letter-spacing: .5px;
+
+}
+
+
+
+
+
+/* ================= NAV BUTTON ================= */
+
+.btn1 {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 120px;
+
+    height: 46px;
+
+    background: var(--blue);
+
+    color: #fff;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: .3s;
+
+}
+
+.btn1:hover {
+
+    background: var(--blue2);
+
+}
+
+
+
+/* ================= HERO ================= */
+
+.hero {
+
+    min-height: calc(100vh - 80px);
+
+    padding: 30px 8%;
+
+    display: grid;
+
+    grid-template-columns: 1.2fr .8fr;
+
+    gap: 70px;
+
+    align-items: center;
+
+}
+
+
+
+/* ================= COMMON ================= */
+
+p {
+
+    color: var(--grey);
+
+}
+
+button {
+
+    cursor: pointer;
+
+    border: none;
+
+}
+
+/* ================= LEFT ================= */
+
+.left {
+
+    max-width: 650px;
+
+}
+
+
+
+/* TAG */
+
+.tag {
+
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    background: var(--light);
+
+    color: var(--blue);
+
+    border-radius: 25px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: .6px;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+/* HEADING */
+
+.left h1 {
+
+    font-size: 54px;
+
+    line-height: 68px;
+
+    font-weight: 800;
+
+    color: var(--text);
+
+    margin-bottom: 22px;
+
+}
+
+
+
+/* DESCRIPTION */
+
+.desc {
+
+    font-size: 17px;
+
+    line-height: 30px;
+
+    color: var(--grey);
+
+    max-width: 590px;
+
+    margin-bottom: 38px;
+
+}
+
+
+
+/* POINTERS */
+
+.pointer {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    margin-bottom: 38px;
+
+}
+
+
+
+/* SINGLE POINTER */
+
+.item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+
+
+/* BLUE BAR */
+
+.item span {
+
+    width: 8px;
+
+    height: 30px;
+
+    border-radius: 30px;
+
+    background: var(--blue);
+
+    flex-shrink: 0;
+
+}
+
+
+
+/* POINTER TEXT */
+
+.item p {
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    color: #374151;
+
+}
+
+
+
+/* QUOTE */
+
+.quote {
+
+    background: #ffffff;
+
+    border: 1px solid var(--border);
+
+    border-left: 5px solid var(--blue);
+
+    border-radius: 18px;
+
+    padding: 15px 24px;
+
+    max-width: 600px;
+
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .05);
+
+}
+
+
+
+/* QUOTE TEXT */
+
+.quote p {
+
+    font-size: 15px;
+
+    line-height: 28px;
+
+    color: #374151;
+
+    font-style: italic;
+
+}
+
+
+
+/* SMALL HOVER EFFECT */
+
+.quote:hover {
+
+    transform: translateY(-3px);
+
+    transition: .3s;
+
+    box-shadow: 0 18px 40px rgba(37, 99, 235, .08);
+
+}
+
+
+
+/* POINTER HOVER */
+
+.item {
+
+    transition: .3s;
+
+}
+
+.item:hover {
+
+    transform: translateX(6px);
+
+}
+
+.item:hover span {
+
+    background: var(--blue2);
+
+}
+
+/* ================= RIGHT ================= */
+
+.right {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+}
+
+
+
+/* ================= LOGIN CARD ================= */
+
+.logincard {
+
+    width: 430px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    box-shadow: 0 20px 50px rgba(37, 99, 235, .08);
+
+    transition: .35s;
+
+}
+
+.logincard:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 28px 70px rgba(37, 99, 235, .12);
+
+}
+
+
+
+/* ================= SMALL TAG ================= */
+
+.smalltag {
+
+    width: max-content;
+
+    padding: 8px 16px;
+
+    background: var(--light);
+
+    color: var(--blue);
+
+    border-radius: 25px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: .5px;
+
+}
+
+
+
+/* ================= HEADING ================= */
+
+.logincard h2 {
+
+    font-size: 34px;
+
+    color: var(--text);
+
+}
+
+
+
+/* ================= SUB TEXT ================= */
+
+.sub {
+
+    font-size: 15px;
+
+    line-height: 27px;
+
+    color: var(--grey);
+
+}
+
+
+
+/* ================= LOGIN BUTTON ================= */
+
+.loginbtn {
+
+    width: 100%;
+
+    height: 52px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: var(--blue);
+
+    color: white;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: .3s;
+
+}
+
+.loginbtn:hover {
+
+    background: var(--blue2);
+
+}
+
+
+
+/* ================= DIVIDER ================= */
+
+.divider {
+
+    width: 100%;
+
+    height: 1px;
+
+    background: var(--border);
+
+}
+
+
+
+/* ================= STUDENT SECTION ================= */
+
+.student {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+.student h3 {
+
+    font-size: 20px;
+
+    color: var(--text);
+
+}
+
+.student p {
+
+    font-size: 14px;
+
+    line-height: 25px;
+
+    color: var(--grey);
+
+}
+
+
+
+/* ================= STUDENT BUTTON ================= */
+
+.studentbtn {
+
+    width: 100%;
+
+    height: 50px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border: 1.5px solid var(--blue);
+
+    color: var(--blue);
+
+    border-radius: 12px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: .3s;
+
+}
+
+.studentbtn:hover {
+
+    background: var(--light);
+
+}
+
+
+
+/* ================= INFO BOX ================= */
+
+.info {
+
+    padding: 18px;
+
+    background: #F8FAFC;
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+}
+
+.info p {
+
+    font-size: 13px;
+
+    line-height: 23px;
+
+    color: var(--grey);
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px) {
+
+    .hero {
+
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+
+        padding-top: 50px;
+
+    }
+
+    .left {
+
+        max-width: 100%;
+
+    }
+
+    .right {
+
+        justify-content: center;
+
+    }
+
+    .logincard {
+
+        width: 380px;
+
+    }
+
+}
+
+
+
+@media(max-width:900px) {
+
+    header {
+
+        padding: 0 5%;
+
+    }
+
+    .hero {
+
+        padding: 50px 5%;
+
+    }
+
+    nav ul {
+
+        gap: 25px;
+
+    }
+
+    .left h1 {
+
+        font-size: 44px;
+
+        line-height: 56px;
+
+    }
+
+    .desc {
+
+        font-size: 16px;
+
+    }
+
+}
+
+
+
+@media(max-width:768px) {
+
+    header {
+
+        height: auto;
+
+        padding: 18px 5%;
+
+        flex-direction: column;
+
+        gap: 18px;
+
+    }
+
+    nav ul {
+
+        gap: 18px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    .hero {
+
+        padding: 45px 5%;
+
+    }
+
+    .left {
+
+        text-align: center;
+
+    }
+
+    .tag {
+
+        margin: auto;
+
+        margin-bottom: 25px;
+
+    }
+
+    .left h1 {
+
+        font-size: 38px;
+
+        line-height: 48px;
+
+    }
+
+    .desc {
+
+        margin: auto;
+
+        margin-bottom: 35px;
+
+    }
+
+    .pointer {
+
+        align-items: flex-start;
+
+        max-width: 420px;
+
+        margin: auto;
+
+        margin-bottom: 35px;
+
+    }
+
+    .quote {
+
+        margin: auto;
+
+    }
+
+    .right {
+
+        margin-top: 20px;
+
+    }
+
+    .logincard {
+
+        width: 100%;
+
+        max-width: 420px;
+
+        padding: 35px;
+
+    }
+
+}
+
+
+
+@media(max-width:500px) {
+
+    .hero {
+
+        padding: 35px 20px;
+
+    }
+
+    .logo h2 {
+
+        font-size: 28px;
+
+    }
+
+    nav ul {
+
+        display: none;
+
+    }
+
+    .btn1 {
+
+        width: 110px;
+
+        height: 44px;
+
+        font-size: 14px;
+
+    }
+
+    .left h1 {
+
+        font-size: 32px;
+
+        line-height: 42px;
+
+    }
+
+    .desc {
+
+        font-size: 15px;
+
+        line-height: 28px;
+
+    }
+
+    .item {
+
+        gap: 14px;
+
+    }
+
+    .item p {
+
+        font-size: 15px;
+
+    }
+
+    .item span {
+
+        height: 24px;
+
+        width: 7px;
+
+    }
+
+    .quote {
+
+        padding: 18px;
+
+    }
+
+    .quote p {
+
+        font-size: 14px;
+
+        line-height: 24px;
+
+    }
+
+    .logincard {
+
+        padding: 28px;
+
+        border-radius: 20px;
+
+    }
+
+    .logincard h2 {
+
+        font-size: 28px;
+
+    }
+
+    .student h3 {
+
+        font-size: 18px;
+
+    }
+
+    .loginbtn,
+
+    .studentbtn {
+
+        height: 48px;
+
+        font-size: 14px;
+
+    }
+
+    .info {
+
+        padding: 15px;
+
+    }
+
+    .info p {
+
+        font-size: 12px;
+
+        line-height: 21px;
+
+    }
+
+}
+
+
+
+/* ================= SCROLLBAR ================= */
+
+/* ::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: #F3F4F6;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #2563EB;
+
+    border-radius: 10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #1D4ED8;
+
+} */
+
+
+
+/* ================= SELECTION ================= */
+
+::selection {
+
+    background: #2563EB;
+
+    color: white;
+
+}

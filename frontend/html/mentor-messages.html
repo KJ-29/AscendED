@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Messages | AscendED</title>
+
+    <link rel="stylesheet" href="../css/mentor-messages.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+
+                    <h2>AscendED</h2>
+
+                </div>
+
+                <nav>
+
+                    <a href="mentor-dashboard.html">
+                        Dashboard
+                    </a>
+
+                    <a href="assigned-students.html">
+                        Assigned Students
+                    </a>
+
+                    <a href="resume-reviews.html">
+                        Resume Reviews
+                    </a>
+
+                    <a href="meetings.html">
+                        Meetings
+                    </a>
+
+                    <a href="resources.html">
+                        Resources
+                    </a>
+
+                    <a href="mentor-messages.html" class="active">
+                        Messages
+                    </a>
+
+                    <a href="mentor-profile.html">
+                        Profile
+                    </a>
+
+                    <a href="mentor-settings.html">
+                        Settings
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+
+                Logout
+
+            </a>
+
+        </aside>
+
+        <!-- ================= CONTENT ================= -->
+
+        <main class="content">
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>Messages</h1>
+
+                    <p>
+
+                        Communicate with your assigned students.
+
+                    </p>
+
+                </div>
+
+            </header>
+
+            <!-- ================= CHAT LAYOUT ================= -->
+
+            <section class="chat-container">
+
+                <!-- ================= CONTACTS ================= -->
+
+                <div class="chat-list" id="studentList">
+
+                    <div class="search">
+                        <input type="text" placeholder="Search student">
+                    </div>
+
+                </div>
+
+
+
+                <!-- ================= CHAT WINDOW ================= -->
+
+                <div class="chat-window">
+
+                    <div class="chat-header">
+
+                        <img src="../images/iconn.svg" alt="">
+
+                        <div>
+
+                            <h3 id="chatName">Select a Student</h3>
+
+                            <p id="chatInfo">Department • Year</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="messages" id="messagesContainer">
+                    </div>
+
+                </div>
+
+
+                <!-- ================= MESSAGE BOX ================= -->
+
+                <div class="message-box">
+
+                    <input id="messageInput" type="text" placeholder="Type your message...">
+
+                    <button class="send-btn">
+
+                        Send
+
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/mentor-messages.js"></script>
+
+</body>
+
+</html>

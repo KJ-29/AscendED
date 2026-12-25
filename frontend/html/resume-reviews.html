@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resume Reviews | AscendED</title>
+
+    <link rel="stylesheet" href="../css/resume-reviews.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+
+                    <h2>AscendED</h2>
+
+                </div>
+
+                <nav>
+
+                    <a href="mentor-dashboard.html">
+                        Dashboard
+                    </a>
+
+                    <a href="assigned-students.html">
+                        Assigned Students
+                    </a>
+
+                    <a href="resume-reviews.html" class="active">
+                        Resume Reviews
+                    </a>
+
+                    <a href="meetings.html">
+                        Meetings
+                    </a>
+
+                    <a href="resources.html">
+                        Resources
+                    </a>
+
+                    <a href="mentor-messages.html">
+                        Messages
+                    </a>
+
+                    <a href="mentor-profile.html">
+                        Profile
+                    </a>
+
+                    <a href="mentor-settings.html">
+                        Settings
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+
+                Logout
+
+            </a>
+
+        </aside>
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="content">
+
+            <!-- ================= PAGE HEADER ================= -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>Resume Reviews</h1>
+
+                    <p>
+
+                        Review submitted resumes, provide feedback and monitor review progress.
+
+                    </p>
+
+                </div>
+
+            </header>
+
+            <!-- ================= FILTER BAR ================= -->
+
+            <!-- ================= FILTER BAR ================= -->
+
+            <section class="toolbar">
+
+                <input type="text" id="searchInput" placeholder="Search by student name or Student ID">
+
+                <select id="statusFilter">
+
+                    <option value="">All Status</option>
+
+                    <option value="Pending">
+                        Pending
+                    </option>
+
+                    <option value="Reviewed">
+                        Reviewed
+                    </option>
+
+                </select>
+
+
+                <select id="branchFilter">
+
+                    <option value="">
+                        All Branches
+                    </option>
+
+                </select>
+
+
+                <select id="sortFilter">
+
+                    <option value="newest">
+                        Latest First
+                    </option>
+
+                    <option value="oldest">
+                        Oldest First
+                    </option>
+
+                    <option value="name">
+                        Student Name
+                    </option>
+
+                </select>
+
+            </section>
+
+            <!-- ================= REVIEW TABLE ================= -->
+
+            <section class="review-table">
+
+
+                <div class="table-head">
+
+                    <div>Student ID</div>
+                    <div>Status</div>
+                    <div>Feedback</div>
+                    <div>Actions</div>
+
+                </div>
+
+
+                <div id="reviewsContainer">
+
+
+                </div>
+
+
+            </section>
+
+            <!-- ================= REVIEW SUMMARY ================= -->
+
+            <!-- ================= REVIEW SUMMARY ================= -->
+
+            <section class="summary-grid">
+
+                <div class="summary-card">
+                    <h3>Total Reviews</h3>
+                    <h2 id="totalReviews">0</h2>
+                    <p>This Semester</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Pending</h3>
+                    <h2 id="pendingReviews">0</h2>
+                    <p>Awaiting Review</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Reviewed</h3>
+                    <h2 id="reviewedReviews">0</h2>
+                    <p>Completed Reviews</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Average ATS</h3>
+                    <h2 id="averageATS">N/A</h2>
+                    <p>Across Students</p>
+                </div>
+
+            </section>
+
+
+            <!-- ================= PAGINATION ================= -->
+
+            <div class="pagination" id="pagination">
+                <button class="page-btn active">1</button>
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/resume-reviews.js"></script>
+
+</body>
+
+</html>

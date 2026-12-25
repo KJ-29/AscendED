@@ -1,0 +1,1288 @@
+/* ================= GOOGLE FONT ================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Manrope',sans-serif;
+}
+
+:root{
+
+    --primary:#1E3A8A;
+    --primary-dark:#163170;
+    --primary-light:#EEF4FF;
+
+    --bg:#F6F8FC;
+    --card:#FFFFFF;
+
+    --text:#1F2937;
+    --grey:#6B7280;
+
+    --border:#E6EAF2;
+
+    --shadow:0 8px 24px rgba(15,23,42,.06);
+
+}
+
+body{
+
+    background:var(--bg);
+    color:var(--text);
+
+}
+
+
+/* ================= LAYOUT ================= */
+
+.container{
+
+    display:flex;
+    min-height:100vh;
+
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+
+    width:245px;
+    height:100vh;
+
+    position:fixed;
+    left:0;
+    top:0;
+
+    background:#fff;
+
+    border-right:1px solid var(--border);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:20px 18px;
+
+}
+
+.logo{
+
+    margin-bottom:28px;
+
+}
+
+.logo h2{
+
+    color:var(--primary);
+
+    font-size:26px;
+    font-weight:800;
+
+}
+
+.sidebar nav{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:3px;
+
+    flex:1;
+
+}
+
+.sidebar nav a{
+
+    text-decoration:none;
+
+    color:var(--grey);
+
+    padding:9px 14px;
+
+    border-radius:10px;
+
+    font-size:14px;
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.sidebar nav a:hover{
+
+    background:var(--primary-light);
+    color:var(--primary);
+
+}
+
+.sidebar nav a.active{
+
+    background:var(--primary);
+    color:#fff;
+
+}
+
+.logout{
+
+    text-decoration:none;
+
+    text-align:center;
+
+    padding:10px;
+
+    background:#F3F4F6;
+
+    border-radius:10px;
+
+    color:#444;
+
+    font-size:14px;
+    font-weight:700;
+
+    transition:.25s;
+
+}
+
+.logout:hover{
+
+    background:#E5E7EB;
+
+}
+
+
+/* ================= CONTENT ================= */
+
+.content{
+
+    flex:1;
+
+    margin-left:245px;
+
+    padding:20px;
+
+}
+
+
+/* ================= TOPBAR ================= */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:16px;
+
+}
+
+.topbar h1{
+
+    font-size:28px;
+    font-weight:800;
+
+    margin-bottom:4px;
+
+}
+
+.topbar p{
+
+    color:var(--grey);
+
+    font-size:14px;
+
+}
+
+.profile{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+}
+
+.notify{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+
+    background:#fff;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    box-shadow:var(--shadow);
+
+}
+
+.notify img{
+
+    width:20px;
+
+}
+
+.avatar img{
+
+    width:46px;
+    height:46px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+/* ================= MENTOR OVERVIEW ================= */
+
+.mentor-overview{
+
+    background:var(--primary-light);
+
+    border-radius:14px;
+
+    padding:18px 20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:16px;
+
+    border:1px solid #DCE8FF;
+
+}
+
+.mentor-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.mentor-info img{
+
+    width:64px;
+    height:64px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #fff;
+
+}
+
+.mentor-info h2{
+
+    font-size:20px;
+
+    margin-bottom:4px;
+
+}
+
+.mentor-info p{
+
+    font-size:14px;
+
+    color:var(--grey);
+
+    margin-bottom:5px;
+
+}
+
+.mentor-info span{
+
+    font-size:13px;
+
+    color:var(--primary);
+
+    font-weight:700;
+
+}
+
+.mentor-status{
+
+    text-align:right;
+
+}
+
+.mentor-status h3{
+
+    font-size:15px;
+
+    margin-bottom:6px;
+
+}
+
+.mentor-status p{
+
+    font-size:24px;
+
+    font-weight:800;
+
+    color:var(--primary);
+
+    margin-bottom:8px;
+
+}
+
+.active-badge{
+
+    display:inline-block;
+
+    padding:6px 12px;
+
+    background:#DFF7E8;
+
+    color:#1E8E3E;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    font-weight:700;
+
+}
+
+
+/* ================= STATS GRID ================= */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:16px;
+
+    margin-bottom:16px;
+
+}
+
+.stat-card{
+
+    background:var(--card);
+
+    border-radius:14px;
+
+    padding:16px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.icon{
+
+    width:48px;
+    height:48px;
+
+    background:var(--primary-light);
+
+    border-radius:12px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+}
+
+.stat-card h2{
+
+    font-size:24px;
+
+    color:var(--primary);
+
+    margin-bottom:3px;
+
+}
+
+.stat-card p{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+}
+
+
+/* ================= COMMON CARD ================= */
+
+.card{
+
+    background:#fff;
+
+    border-radius:14px;
+
+    padding:18px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.card-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:14px;
+
+}
+
+.card-header h2{
+
+    font-size:17px;
+
+}
+
+.card-header a{
+
+    text-decoration:none;
+
+    color:var(--primary);
+
+    font-size:13px;
+
+    font-weight:700;
+
+}
+
+/* ================= DASHBOARD GRID ================= */
+
+.dashboard-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:16px;
+
+    margin-bottom:16px;
+
+}
+
+
+/* ================= ASSIGNED STUDENTS ================= */
+
+.student-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.student{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:12px;
+
+    padding:10px 12px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    transition:.25s;
+
+}
+
+.student:hover{
+
+    background:#F8FAFC;
+
+}
+
+.student img{
+
+    width:46px;
+    height:46px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.student-info{
+
+    flex:1;
+
+}
+
+.student-info h4{
+
+    font-size:14px;
+
+    margin-bottom:3px;
+
+}
+
+.student-info p{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+}
+
+
+/* ================= BUTTON ================= */
+
+.primary-btn{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:8px 16px;
+
+    border-radius:8px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.primary-btn:hover{
+
+    background:var(--primary-dark);
+
+}
+
+
+/* ================= RESUME REVIEW ================= */
+
+.review-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.review-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:12px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+}
+
+.review-item h4{
+
+    font-size:14px;
+
+    margin-bottom:4px;
+
+}
+
+.review-item p{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+}
+
+
+/* ================= STATUS BADGES ================= */
+
+.pending{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+    padding:5px 10px;
+
+    border-radius:20px;
+
+    font-size:11px;
+
+    font-weight:700;
+
+}
+
+.progress{
+
+    background:#DBEAFE;
+
+    color:#1D4ED8;
+
+    padding:5px 10px;
+
+    border-radius:20px;
+
+    font-size:11px;
+
+    font-weight:700;
+
+}
+
+/* ================= UPCOMING MEETINGS ================= */
+
+.meeting-list{
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+
+}
+
+.meeting{
+
+    display:flex;
+    gap:14px;
+    align-items:center;
+
+    padding:12px;
+
+    border:1px solid var(--border);
+    border-radius:10px;
+
+    transition:.25s;
+
+}
+
+.meeting:hover{
+
+    background:#F8FAFC;
+
+}
+
+.meeting-time{
+
+    min-width:75px;
+
+    text-align:center;
+
+}
+
+.meeting-time h3{
+
+    font-size:15px;
+
+    color:var(--primary);
+
+    margin-bottom:3px;
+
+}
+
+.meeting-time span{
+
+    font-size:12px;
+    color:var(--grey);
+
+}
+
+.meeting-info h4{
+
+    font-size:14px;
+
+    margin-bottom:4px;
+
+}
+
+.meeting-info p{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+}
+
+
+/* ================= STUDENT PROGRESS ================= */
+
+.progress-list{
+
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+
+}
+
+.progress-head{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:6px;
+
+}
+
+.progress-head h4{
+
+    font-size:13px;
+
+}
+
+.progress-head span{
+
+    font-size:12px;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.progress-bar{
+
+    width:100%;
+    height:7px;
+
+    background:#E5E7EB;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+.fill{
+
+    height:100%;
+
+    border-radius:30px;
+
+    background:linear-gradient(90deg,#2563EB,#3B82F6);
+
+}
+
+.fill-91{width:91%;}
+.fill-74{width:74%;}
+.fill-96{width:96%;}
+.fill-82{width:82%;}
+
+
+/* ================= RECENT ACTIVITY ================= */
+
+.activity-list{
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+
+}
+
+.activity{
+
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+
+    padding:10px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+}
+
+.activity-icon{
+
+    width:40px;
+    height:40px;
+
+    background:var(--primary-light);
+
+    border-radius:10px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:18px;
+
+}
+
+.activity h4{
+
+    font-size:14px;
+
+    margin-bottom:3px;
+
+}
+
+.activity p{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+    margin-bottom:4px;
+
+}
+
+.activity span{
+
+    font-size:11px;
+
+    color:#9CA3AF;
+
+}
+
+
+/* ================= QUICK ACTIONS ================= */
+
+.quick-actions{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:12px;
+
+}
+
+.action-card{
+
+    text-decoration:none;
+
+    color:inherit;
+
+    padding:14px;
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    transition:.25s;
+
+}
+
+.action-card:hover{
+
+    background:var(--primary-light);
+
+    border-color:#C7D2FE;
+
+    transform:translateY(-2px);
+
+}
+
+.action-card h3{
+
+    font-size:14px;
+
+    margin-bottom:6px;
+
+}
+
+.action-card p{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+    line-height:1.5;
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1100px){
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .dashboard-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        width:220px;
+
+    }
+
+    .content{
+
+        margin-left:220px;
+
+    }
+
+    .mentor-overview{
+
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+
+    }
+
+    .mentor-status{
+
+        text-align:left;
+
+    }
+
+    .quick-actions{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .content{
+
+        margin-left:0;
+        padding:16px;
+
+    }
+
+    .topbar{
+
+        flex-direction:column;
+        align-items:flex-start;
+        gap:12px;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .student,
+    .meeting,
+    .review-item{
+
+        flex-direction:column;
+        align-items:flex-start;
+
+    }
+
+    .primary-btn{
+
+        width:100%;
+
+    }
+
+}
+
+/* ==========================================
+   DASHBOARD UI FIX
+========================================== */
+
+/* Prevent cards from overflowing */
+.content {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+    width: 100%;
+}
+
+.dashboard-grid .card {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   ASSIGNED STUDENTS
+========================================== */
+
+.student-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.student-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 14px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    min-height: 52px;
+    box-sizing: border-box;
+}
+
+.student-item:hover {
+    background: #f8fafc;
+}
+
+.student-item > div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.student-item h4 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.student-item p {
+    margin: 0;
+    font-size: 11px;
+    color: #6b7280;
+}
+
+.student-item > div:last-child {
+    display: flex;
+    align-items: center;
+}
+
+.student-item > div:last-child span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #27469b;
+
+    background: #eef3ff;
+    padding: 5px 9px;
+    border-radius: 6px;
+}
+
+
+/* ==========================================
+   RESUME REVIEW QUEUE
+========================================== */
+
+.review-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.review-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 14px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    background: #fff;
+
+    box-sizing: border-box;
+}
+
+.review-item > div {
+    min-width: 0;
+}
+
+.review-item h4 {
+    margin: 0 0 3px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.review-item p {
+    margin: 0;
+    font-size: 11px;
+    color: #6b7280;
+}
+
+.review-item .pending,
+.review-item .progress {
+    flex-shrink: 0;
+
+    padding: 5px 9px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.review-item .pending {
+    background: #fff3cd;
+    color: #b45309;
+}
+
+.review-item .progress {
+    background: #e5efff;
+    color: #2854a6;
+}
+
+
+/* ==========================================
+   CARD HEADER
+========================================== */
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 8px;
+}
+
+.card-header h2 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.card-header a {
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #24449a;
+}
+
+
+/* ==========================================
+   MEETINGS
+========================================== */
+
+.meeting-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.meeting {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 12px 14px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.meeting-time {
+    min-width: 75px;
+}
+
+.meeting-time h3 {
+    margin: 0;
+    font-size: 12px;
+    color: #24449a;
+}
+
+.meeting-time span {
+    font-size: 10px;
+    color: #6b7280;
+}
+
+.meeting-info {
+    min-width: 0;
+}
+
+.meeting-info h4 {
+    margin: 0 0 3px;
+    font-size: 13px;
+}
+
+.meeting-info p {
+    margin: 0;
+    font-size: 11px;
+    color: #6b7280;
+}
+
+
+/* ==========================================
+   MOBILE / SMALL SCREEN
+========================================== */
+
+@media (max-width: 900px) {
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

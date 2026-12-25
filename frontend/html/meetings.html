@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meetings | AscendED</title>
+
+    <link rel="stylesheet" href="../css/meetings.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+<script src="../js/meetings.js"></script>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+
+                <h2>AscendED</h2>
+
+            </div>
+
+            <nav>
+
+                <a href="mentor-dashboard.html">
+                    Dashboard
+                </a>
+
+                <a href="assigned-students.html">
+                    Assigned Students
+                </a>
+
+                <a href="resume-reviews.html">
+                    Resume Reviews
+                </a>
+
+                <a href="meetings.html" class="active">
+                    Meetings
+                </a>
+
+                <a href="resources.html">
+                    Resources
+                </a>
+
+                <a href="mentor-messages.html">
+                    Messages
+                </a>
+
+                <a href="mentor-profile.html">
+                    Profile
+                </a>
+
+                <a href="mentor-settings.html">
+                    Settings
+                </a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+
+            Logout
+
+        </a>
+
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="content">
+
+        <!-- ================= PAGE HEADER ================= -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Meetings</h1>
+
+                <p>
+
+                    Manage mentoring sessions and upcoming appointments.
+
+                </p>
+
+            </div>
+
+            <button class="schedule-btn">
+
+                Schedule Meeting
+
+            </button>
+
+        </header>
+
+        <!-- ================= FILTER BAR ================= -->
+
+        <section class="toolbar">
+
+            <input
+                type="text"
+                placeholder="Search by student name">
+
+            <select>
+
+                <option>All Meetings</option>
+                <option>Today</option>
+                <option>This Week</option>
+                <option>Completed</option>
+
+            </select>
+
+            <select>
+
+                <option>All Types</option>
+                <option>Resume Review</option>
+                <option>Career Guidance</option>
+                <option>Mock Interview</option>
+
+            </select>
+
+        </section>
+
+        <!-- ================= MEETING LIST ================= -->
+
+        <section class="meeting-list">
+
+                        <!-- ================= TODAY ================= -->
+
+            <h2 class="section-title">
+
+                Today's Meetings
+
+            </h2>
+
+            <div class="meeting-card">
+
+                <div class="meeting-time">
+
+                    <h3>10:00 AM</h3>
+
+                    <span>30 Minutes</span>
+
+                </div>
+
+                <div class="meeting-content">
+
+                    <h3>Resume Review Session</h3>
+
+                    <p>Rahul Mehta • B.Tech CSE • STU-21034</p>
+
+                    <p>Discussion on resume improvements for internship applications.</p>
+
+                </div>
+
+                <div class="meeting-status">
+
+                    <span class="status ongoing">
+
+                        Ongoing
+
+                    </span>
+
+                </div>
+
+                <div class="meeting-actions">
+
+                    <button class="primary-btn">
+
+                        Join
+
+                    </button>
+
+                    <button>
+
+                        Details
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="meeting-card">
+
+                <div class="meeting-time">
+
+                    <h3>02:30 PM</h3>
+
+                    <span>45 Minutes</span>
+
+                </div>
+
+                <div class="meeting-content">
+
+                    <h3>Career Guidance</h3>
+
+                    <p>Ananya Gupta • B.Tech IT • STU-21058</p>
+
+                    <p>Career roadmap planning and internship preparation.</p>
+
+                </div>
+
+                <div class="meeting-status">
+
+                    <span class="status upcoming">
+
+                        Upcoming
+
+                    </span>
+
+                </div>
+
+                <div class="meeting-actions">
+
+                    <button class="primary-btn">
+
+                        Join
+
+                    </button>
+
+                    <button>
+
+                        Details
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= UPCOMING ================= -->
+
+            <h2 class="section-title">
+
+                Upcoming Meetings
+
+            </h2>
+
+            <div class="meeting-card">
+
+                <div class="meeting-time">
+
+                    <h3>11:00 AM</h3>
+
+                    <span>Tomorrow</span>
+
+                </div>
+
+                <div class="meeting-content">
+
+                    <h3>Mock Interview</h3>
+
+                    <p>Arjun Verma • AI & DS • STU-21071</p>
+
+                    <p>Technical interview practice for product-based companies.</p>
+
+                </div>
+
+                <div class="meeting-status">
+
+                    <span class="status scheduled">
+
+                        Scheduled
+
+                    </span>
+
+                </div>
+
+                <div class="meeting-actions">
+
+                    <button class="primary-btn">
+
+                        Edit
+
+                    </button>
+
+                    <button>
+
+                        Cancel
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="meeting-card">
+
+                <div class="meeting-time">
+
+                    <h3>03:00 PM</h3>
+
+                    <span>22 Jul</span>
+
+                </div>
+
+                <div class="meeting-content">
+
+                    <h3>Progress Review</h3>
+
+                    <p>Priyanshi Jain • B.Tech CSE • STU-21084</p>
+
+                    <p>Monthly progress discussion and action plan review.</p>
+
+                </div>
+
+                <div class="meeting-status">
+
+                    <span class="status scheduled">
+
+                        Scheduled
+
+                    </span>
+
+                </div>
+
+                <div class="meeting-actions">
+
+                    <button class="primary-btn">
+
+                        Edit
+
+                    </button>
+
+                    <button>
+
+                        Cancel
+
+                    </button>
+
+                </div>
+
+            </div>
+
+                        <!-- ================= COMPLETED MEETINGS ================= -->
+
+            <h2 class="section-title">
+
+                Completed Meetings
+
+            </h2>
+
+            <div class="meeting-card completed-card">
+
+                <div class="meeting-time">
+
+                    <h3>09:30 AM</h3>
+
+                    <span>17 Jul</span>
+
+                </div>
+
+                <div class="meeting-content">
+
+                    <h3>Resume Discussion</h3>
+
+                    <p>Harsh Sharma • Information Technology • STU-21102</p>
+
+                    <p>Resume feedback shared and action items assigned.</p>
+
+                </div>
+
+                <div class="meeting-status">
+
+                    <span class="status completed">
+
+                        Completed
+
+                    </span>
+
+                </div>
+
+                <div class="meeting-actions">
+
+                    <button class="primary-btn">
+
+                        Notes
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= MEETING SUMMARY ================= -->
+
+            <section class="summary-grid">
+
+                <div class="summary-card">
+
+                    <h3>Total Meetings</h3>
+
+                    <h2>38</h2>
+
+                    <p>This Semester</p>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <h3>Today's Meetings</h3>
+
+                    <h2>2</h2>
+
+                    <p>1 Ongoing</p>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <h3>Upcoming</h3>
+
+                    <h2>12</h2>
+
+                    <p>Next 7 Days</p>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <h3>Completed</h3>
+
+                    <h2>24</h2>
+
+                    <p>Successfully Conducted</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= PAGINATION ================= -->
+
+            <div class="pagination">
+
+                <button class="page-btn active">
+
+                    1
+
+                </button>
+
+                <button class="page-btn">
+
+                    2
+
+                </button>
+
+                <button class="page-btn">
+
+                    Next
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+
+</html>

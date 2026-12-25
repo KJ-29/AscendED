@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDC Mentors | AscendED</title>
+
+    <link rel="stylesheet" href="../css/cdc-mentors.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                <h2>AscendED</h2>
+            </div>
+
+            <nav>
+
+                <a href="cdc-dashboard.html">
+                    Dashboard
+                </a>
+
+                <a href="cdc-students.html">
+                    Students
+                </a>
+
+                <a href="cdc-mentors.html" class="active">
+                    Mentors
+                </a>
+
+                <a href="cdc-opportunities.html">
+                    Opportunities
+                </a>
+
+                <a href="cdc-messages.html">
+                    Messages
+                </a>
+
+                <a href="cdc-analytics.html">
+                    Analytics
+                </a>
+
+                <a href="cdc-announcements.html">
+                    Announcements
+                </a>
+
+                <a href="cdc-reports.html">
+                    Reports
+                </a>
+
+                <a href="cdc-profile.html">
+                    Profile
+                </a>
+
+                <a href="cdc-settings.html">
+                    Settings
+                </a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- CONTENT -->
+
+    <main class="content">
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Mentor Management</h1>
+
+                <p>
+                    Manage faculty mentors, student allocations and mentoring information.
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- FILTER BAR -->
+
+        <section class="toolbar">
+
+            <input
+                type="text"
+                id="mentorSearch"
+                placeholder="Search Mentor Name or Mentor ID">
+
+            <select id="departmentFilter">
+
+                <option value="All">
+                    All Departments
+                </option>
+
+            </select>
+
+            <select id="sortFilter">
+
+                <option value="default">
+                    Sort By
+                </option>
+
+                <option value="name">
+                    Name
+                </option>
+
+                <option value="department">
+                    Department
+                </option>
+
+            </select>
+
+        </section>
+
+
+        <!-- MENTOR TABLE -->
+
+        <section class="table-card">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Mentor ID</th>
+
+                        <th>Name</th>
+
+                        <th>Department</th>
+
+                        <th>Designation</th>
+
+                        <th>Email</th>
+
+                        <th>Students</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="mentorTableBody">
+
+                    <tr>
+
+                        <td colspan="7">
+                            Loading mentors...
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- SUMMARY -->
+
+        <section class="summary-grid">
+
+            <div class="summary-card">
+
+                <h3>Total Mentors</h3>
+
+                <h2 id="totalMentors">
+                    0
+                </h2>
+
+                <p>
+                    Registered Faculty
+                </p>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h3>Computer Science</h3>
+
+                <h2 id="cseMentors">
+                    0
+                </h2>
+
+                <p>
+                    Faculty Mentors
+                </p>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h3>Information Technology</h3>
+
+                <h2 id="itMentors">
+                    0
+                </h2>
+
+                <p>
+                    Faculty Mentors
+                </p>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h3>Departments</h3>
+
+                <h2 id="departmentCount">
+                    0
+                </h2>
+
+                <p>
+                    Covered
+                </p>
+
+            </div>
+
+        </section>
+
+        <div id="mentorModal" class="modal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+            <h2 id="mentorModalTitle">Mentor Profile</h2>
+
+            <button id="closeMentorModal" type="button">
+                ×
+            </button>
+        </div>
+
+
+        <div class="form-group">
+            <label>Mentor ID</label>
+            <input type="text" id="mentorId">
+        </div>
+
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="mentorName">
+        </div>
+
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="mentorEmail">
+        </div>
+
+
+        <div class="form-group">
+            <label>Department</label>
+            <input type="text" id="mentorDepartment">
+        </div>
+
+
+        <div class="form-group">
+            <label>Designation</label>
+            <input type="text" id="mentorDesignation">
+        </div>
+
+
+        <div class="modal-buttons">
+
+            <button
+                type="button"
+                id="cancelMentor">
+                Cancel
+            </button>
+
+            <button
+                type="button"
+                id="saveMentor">
+                Save Changes
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+    </main>
+
+</div>
+
+
+<!-- VIEW / MANAGE MODAL -->
+
+<div id="mentorModal" class="mentor-modal">
+
+    <div class="mentor-modal-content">
+
+        <div class="modal-header">
+
+            <div>
+
+                <h2 id="modalTitle">
+                    Mentor Details
+                </h2>
+
+                <p id="modalSubtitle">
+                    Mentor information
+                </p>
+
+            </div>
+
+            <button
+                type="button"
+                id="closeMentorModal"
+                class="close-modal">
+                ×
+            </button>
+
+        </div>
+
+
+        <input
+            type="text"
+            id="mentorId"
+            placeholder="Mentor ID"
+            readonly>
+
+
+        <input
+            type="text"
+            id="mentorName"
+            placeholder="Full Name">
+
+
+        <input
+            type="email"
+            id="mentorEmail"
+            placeholder="Email">
+
+
+        <select id="mentorDepartment">
+
+            <option value="">
+                Select Department
+            </option>
+
+            <option value="Computer Science">
+                Computer Science
+            </option>
+
+            <option value="Information Technology">
+                Information Technology
+            </option>
+
+            <option value="Electronics">
+                Electronics
+            </option>
+
+            <option value="Mechanical">
+                Mechanical
+            </option>
+
+        </select>
+
+
+        <input
+            type="text"
+            id="mentorDesignation"
+            placeholder="Designation">
+
+
+        <div class="modal-buttons">
+
+            <button
+                type="button"
+                id="cancelMentor"
+                class="cancel-btn">
+                Cancel
+            </button>
+
+            <button
+                type="button"
+                id="saveMentor"
+                class="save-btn">
+                Save Changes
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="../js/common.js"></script>
+<script src="../js/cdc-mentors.js"></script>
+
+</body>
+
+</html>

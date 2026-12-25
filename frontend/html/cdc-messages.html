@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDC Messages - AscendED</title>
+
+    <link rel="stylesheet" href="../css/cdc-dashboard.css">
+    <link rel="stylesheet" href="../css/cdc-messages.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="../js/common.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+                    <h2>AscendED</h2>
+                </div>
+
+                <nav>
+
+                    <a href="cdc-dashboard.html">
+                        Dashboard
+                    </a>
+
+                    <a href="cdc-students.html">
+                        Students
+                    </a>
+
+                    <a href="cdc-mentors.html">
+                        Mentors
+                    </a>
+
+                    <a href="cdc-opportunities.html">
+                        Opportunities
+                    </a>
+
+                                      <a href="cdc-messages.html" class="active">
+                        <span>Messages</span>
+                    </a>
+
+
+                    <a href="cdc-analytics.html">
+                        Analytics
+                    </a>
+
+                    <a href="cdc-announcements.html">
+                        Announcements
+                    </a>
+
+                    <a href="cdc-reports.html">
+                        Reports
+                    </a>
+
+                    <a href="cdc-profile.html">
+                        Profile
+                    </a>
+
+                    <a href="cdc-settings.html">
+                        Settings
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+                Logout
+            </a>
+
+        </aside>
+
+
+        <!-- ================= MESSAGE SECTION ================= -->
+
+        <main class="content">
+
+            <div class="messages-page">
+
+                <!-- ================= LEFT SIDE ================= -->
+
+                <div class="student-list">
+
+                    <div class="list-header">
+                        <h2>Messages</h2>
+                        <p>Student Communication</p>
+                    </div>
+
+                    <div id="studentList">
+
+                        <p class="empty-text">
+                            Loading messages...
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= RIGHT SIDE ================= -->
+
+                <div class="chat-section">
+
+                    <div class="chat-header">
+
+                        <div>
+
+                            <h2 id="chatStudent">
+                                Select a student
+                            </h2>
+
+                            <span id="chatSubtitle">
+                                Student Messages
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="messages" id="messagesContainer">
+
+                        <div class="empty-chat">
+
+                            <p>
+                                Select a student to view messages.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="message-box">
+
+                        <input type="text"
+                               id="messageInput"
+                               placeholder="Type your reply...">
+
+                        <button class="send-btn"
+                                id="sendBtn">
+                            Send
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="../js/cdc-messages.js"></script>
+
+</body>
+
+</html>

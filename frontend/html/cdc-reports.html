@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDC Reports | AscendED</title>
+
+    <link rel="stylesheet" href="../css/cdc-reports.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+                    <h2>AscendED</h2>
+                </div>
+
+                <nav>
+
+                    <a href="cdc-dashboard.html">
+                        Dashboard
+                    </a>
+
+                    <a href="cdc-students.html">
+                        Students
+                    </a>
+
+                    <a href="cdc-mentors.html">
+                        Mentors
+                    </a>
+
+                    <a href="cdc-opportunities.html">
+                        Opportunities
+                    </a>
+
+                    <a href="cdc-messages.html">
+                        Messages
+                    </a>
+
+                    <a href="cdc-analytics.html">
+                        Analytics
+                    </a>
+
+                    <a href="cdc-announcements.html">
+                        Announcements
+                    </a>
+
+                    <a href="cdc-reports.html" class="active">
+                        Reports
+                    </a>
+
+                    <a href="cdc-profile.html">
+                        Profile
+                    </a>
+
+                    <a href="cdc-settings.html">
+                        Settings
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+                Logout
+            </a>
+
+        </aside>
+
+
+        <!-- ================= CONTENT ================= -->
+
+        <main class="content">
+
+            <!-- ================= TOPBAR ================= -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>
+                        Reports
+                    </h1>
+
+                    <p>
+                        Generate, download and manage institutional career development reports.
+                    </p>
+
+                </div>
+
+                <button class="primary-btn" id="generateReport">
+                    Generate Report
+                </button>
+
+            </header>
+
+
+            <!-- ================= FILTER BAR ================= -->
+
+            <section class="toolbar">
+
+                <input
+                    type="text"
+                    id="searchReport"
+                    placeholder="Search report..."
+                >
+
+                <select id="categoryFilter">
+
+                    <option value="All">
+                        All Categories
+                    </option>
+
+                    <option value="Placement">
+                        Placement
+                    </option>
+
+                    <option value="Students">
+                        Students
+                    </option>
+
+                    <option value="Mentors">
+                        Mentors
+                    </option>
+
+                    <option value="Analytics">
+                        Analytics
+                    </option>
+
+                </select>
+
+                <select id="periodFilter">
+
+                    <option value="All">
+                        Time Period
+                    </option>
+
+                    <option value="Month">
+                        This Month
+                    </option>
+
+                    <option value="Semester">
+                        This Semester
+                    </option>
+
+                    <option value="Year">
+                        This Year
+                    </option>
+
+                </select>
+
+            </section>
+
+
+            <!-- ================= REPORT TABLE ================= -->
+
+            <section class="table-card">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Report Name
+                            </th>
+
+                            <th>
+                                Category
+                            </th>
+
+                            <th>
+                                Generated On
+                            </th>
+
+                            <th>
+                                Format
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                            <th>
+                                Action
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="reportsBody">
+
+                        <tr>
+
+                            <td colspan="6">
+                                Loading reports...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+            <!-- ================= SUMMARY ================= -->
+
+            <section class="summary-grid">
+
+                <div class="summary-card">
+
+                    <h3>
+                        Total Reports
+                    </h3>
+
+                    <h2 id="totalReports">
+                        0
+                    </h2>
+
+                    <p>
+                        Generated This Year
+                    </p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>
+                        Ready
+                    </h3>
+
+                    <h2 id="readyReports">
+                        0
+                    </h2>
+
+                    <p>
+                        Available for Download
+                    </p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>
+                        Processing
+                    </h3>
+
+                    <h2 id="processingReports">
+                        0
+                    </h2>
+
+                    <p>
+                        Currently Generating
+                    </p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>
+                        Downloads
+                    </h3>
+
+                    <h2 id="totalDownloads">
+                        0
+                    </h2>
+
+                    <p>
+                        Total Downloads
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= RECENT REPORTS ================= -->
+
+            <section class="table-card">
+
+                <div class="section-header">
+
+                    <h2>
+                        Recent Report Activity
+                    </h2>
+
+                </div>
+
+                <div
+                    class="activity-list"
+                    id="reportActivity"
+                >
+
+                    <p>
+                        Loading report activity...
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= PAGINATION ================= -->
+
+            <div
+                class="pagination"
+                id="reportsPagination"
+            >
+
+                <!-- Pagination generated by JavaScript -->
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="../js/common.js"></script>
+
+    <script src="../js/cdc-reports.js"></script>
+
+</body>
+
+</html>

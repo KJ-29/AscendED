@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDC Settings | AscendED</title>
+
+    <link rel="stylesheet" href="../css/cdc-settings.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+<script src="../js/cdc-settings.js"></script>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+
+                    <h2>AscendED</h2>
+
+                </div>
+
+                <nav>
+
+                    <a href="cdc-dashboard.html">Dashboard</a>
+
+                    <a href="cdc-students.html">Students</a>
+
+                    <a href="cdc-mentors.html">Mentors</a>
+
+                    <a href="cdc-opportunities.html">Opportunities</a>
+
+                    <a href="cdc-messages.html">
+                        Messages
+                    </a>
+
+                    <a href="cdc-analytics.html">Analytics</a>
+
+                    <a href="cdc-announcements.html">Announcements</a>
+
+                    <a href="cdc-reports.html">Reports</a>
+
+                    <a href="cdc-profile.html">Profile</a>
+
+                    <a href="cdc-settings.html" class="active">Settings</a>
+
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+
+                Logout
+
+            </a>
+
+        </aside>
+
+        <!-- ================= CONTENT ================= -->
+
+        <main class="content">
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>
+
+                        Settings
+
+                    </h1>
+
+                    <p>
+
+                        Configure institutional preferences, notifications and account security.
+
+                    </p>
+
+                </div>
+
+                <button class="primary-btn">
+
+                    Save Settings
+
+                </button>
+
+            </header>
+
+            <!-- ================= GENERAL SETTINGS ================= -->
+
+            <section class="settings-card">
+
+                <div class="section-header">
+
+                    <h2>
+
+                        General Settings
+
+                    </h2>
+
+                </div>
+
+                <div class="settings-grid">
+
+                    <div class="setting-item">
+
+                        <div>
+
+                            <h4>
+
+                                Email Notifications
+
+                            </h4>
+
+                            <span>
+
+                                Receive updates for opportunities and reports.
+
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+
+                            <input type="checkbox" checked>
+
+                            <span class="slider"></span>
+
+                        </label>
+
+                    </div>
+
+                    <div class="setting-item">
+
+                        <div>
+
+                            <h4>
+
+                                Placement Alerts
+
+                            </h4>
+
+                            <span>
+
+                                Notify students about newly published drives.
+
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+
+                            <input type="checkbox" checked>
+
+                            <span class="slider"></span>
+
+                        </label>
+
+                    </div>
+
+                    <div class="setting-item">
+
+                        <div>
+
+                            <h4>
+
+                                Mentor Notifications
+
+                            </h4>
+
+                            <span>
+
+                                Inform mentors about assigned students.
+
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+
+                            <input type="checkbox" checked>
+
+                            <span class="slider"></span>
+
+                        </label>
+
+                    </div>
+
+                    <div class="setting-item">
+
+                        <div>
+
+                            <h4>
+
+                                Maintenance Mode
+
+                            </h4>
+
+                            <span>
+
+                                Temporarily disable student access.
+
+                            </span>
+
+                        </div>
+
+                        <label class="switch">
+
+                            <input type="checkbox">
+
+                            <span class="slider"></span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ================= SECURITY ================= -->
+
+            <section class="settings-card">
+
+                <div class="section-header">
+
+                    <h2>
+
+                        Security
+
+                    </h2>
+
+                </div>
+
+                <div class="security-grid">
+
+                    <button class="secondary-btn">
+
+                        Change Password
+
+                    </button>
+
+                    <button class="secondary-btn">
+
+                        Enable Two-Factor Authentication
+
+                    </button>
+
+                    <button class="secondary-btn">
+
+                        View Login History
+
+                    </button>
+
+                    <button class="secondary-btn">
+
+                        Active Sessions
+
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- ================= SYSTEM PREFERENCES ================= -->
+
+            <section class="settings-card">
+
+                <div class="section-header">
+
+                    <h2>
+
+                        System Preferences
+
+                    </h2>
+
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Academic Session
+
+                        </label>
+
+                        <select>
+
+                            <option>2026 - 2027</option>
+
+                            <option>2025 - 2026</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Default Report Format
+
+                        </label>
+
+                        <select>
+
+                            <option>PDF</option>
+
+                            <option>Excel</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Time Zone
+
+                        </label>
+
+                        <select>
+
+                            <option>Asia/Kolkata</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+
+                            Language
+
+                        </label>
+
+                        <select>
+
+                            <option>English</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ================= DANGER ZONE ================= -->
+
+            <section class="settings-card danger-zone">
+
+                <div class="section-header">
+
+                    <h2>
+
+                        Danger Zone
+
+                    </h2>
+
+                </div>
+
+                <p>
+
+                    These actions are irreversible. Please proceed carefully.
+
+                </p>
+
+                <div class="danger-actions">
+
+                    <button class="danger-btn">
+
+                        Clear Cache
+
+                    </button>
+
+                    <button class="danger-btn">
+
+                        Reset Preferences
+
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

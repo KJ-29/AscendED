@@ -1,0 +1,301 @@
+/* ================= MESSAGES PAGE ================= */
+
+.messages-page {
+    display: flex;
+    width: 100%;
+    height: calc(100vh - 40px);
+    min-height: 600px;
+
+    background: #fff;
+    border: 1px solid #E5E7EB;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+
+/* ================= STUDENT LIST ================= */
+
+.student-list {
+    width: 300px;
+    min-width: 300px;
+
+    background: #fff;
+    border-right: 1px solid #E5E7EB;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.list-header {
+    padding: 18px;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.list-header h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.list-header p {
+    font-size: 12px;
+    color: #6B7280;
+}
+
+
+/* ================= STUDENT CONTACT ================= */
+
+#studentList {
+    overflow-y: auto;
+    flex: 1;
+}
+
+.student-contact {
+    padding: 13px 16px;
+    border-bottom: 1px solid #F3F4F6;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.student-contact:hover {
+    background: #F8FAFC;
+}
+
+.student-contact.active {
+    background: #EEF4FF;
+    border-left: 3px solid #1E3A8A;
+}
+
+.student-contact h3 {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.student-contact p {
+    font-size: 12px;
+    color: #6B7280;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* ================= CHAT SECTION ================= */
+
+.chat-section {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+}
+
+
+/* ================= CHAT HEADER ================= */
+
+.chat-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.chat-header h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.chat-header span {
+    font-size: 12px;
+    color: #6B7280;
+}
+
+
+/* ================= MESSAGES ================= */
+
+.messages {
+    flex: 1;
+    min-height: 0;
+
+    padding: 20px;
+
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    background: #F8FAFC;
+}
+
+
+/* ================= MESSAGE BUBBLES ================= */
+
+.message {
+    max-width: 65%;
+    padding: 10px 13px;
+    border-radius: 10px;
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.message p {
+    margin: 0 0 4px 0;
+}
+
+.message span {
+    display: block;
+    font-size: 10px;
+    color: #6B7280;
+}
+
+
+/* CDC messages */
+
+.message.sent {
+    align-self: flex-end;
+    background: #1E3A8A;
+    color: #fff;
+    border-bottom-right-radius: 3px;
+}
+
+.message.sent span {
+    color: #DCE7FF;
+}
+
+
+/* Student messages */
+
+.message.received {
+    align-self: flex-start;
+    background: #fff;
+    color: #1F2937;
+    border: 1px solid #E5E7EB;
+    border-bottom-left-radius: 3px;
+}
+
+
+/* ================= EMPTY CHAT ================= */
+
+.empty-chat {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #6B7280;
+}
+
+.empty-chat p {
+    font-size: 13px;
+}
+
+
+/* ================= MESSAGE INPUT ================= */
+
+.message-box {
+    display: flex;
+    gap: 10px;
+
+    padding: 14px 16px;
+
+    background: #fff;
+    border-top: 1px solid #E5E7EB;
+}
+
+.message-box input {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 10px 12px;
+
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+
+    outline: none;
+
+    font-size: 13px;
+    font-family: 'Manrope', sans-serif;
+}
+
+.message-box input:focus {
+    border-color: #1E3A8A;
+}
+
+.send-btn {
+    border: none;
+
+    background: #1E3A8A;
+    color: #fff;
+
+    padding: 10px 18px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.send-btn:hover {
+    background: #163170;
+}
+
+
+/* ================= EMPTY STUDENT LIST ================= */
+
+.empty-text {
+    padding: 20px 16px;
+
+    text-align: center;
+
+    color: #6B7280;
+
+    font-size: 12px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px) {
+
+    .student-list {
+        width: 240px;
+        min-width: 240px;
+    }
+
+    .message {
+        max-width: 75%;
+    }
+}
+
+
+@media(max-width:600px) {
+
+    .messages-page {
+        height: calc(100vh - 32px);
+    }
+
+    .student-list {
+        width: 200px;
+        min-width: 200px;
+    }
+
+    .message {
+        max-width: 85%;
+    }
+
+    .message-box {
+        padding: 10px;
+    }
+
+    .send-btn {
+        padding: 10px 14px;
+    }
+}

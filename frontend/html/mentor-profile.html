@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mentor Profile | AscendED</title>
+
+    <link rel="stylesheet" href="../css/mentor-profile.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+
+                <h2>AscendED</h2>
+
+            </div>
+
+            <nav>
+
+                <a href="mentor-dashboard.html">
+                    Dashboard
+                </a>
+
+                <a href="assigned-students.html">
+                    Assigned Students
+                </a>
+
+                <a href="resume-reviews.html">
+                    Resume Reviews
+                </a>
+
+                <a href="meetings.html">
+                    Meetings
+                </a>
+
+                <a href="resources.html">
+                    Resources
+                </a>
+
+                <a href="mentor-messages.html">
+                    Messages
+                </a>
+
+                <a href="mentor-profile.html" class="active">
+                    Profile
+                </a>
+
+                <a href="mentor-settings.html">
+                    Settings
+                </a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+
+            Logout
+
+        </a>
+
+    </aside>
+
+    <!-- ================= CONTENT ================= -->
+
+    <main class="content">
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>My Profile</h1>
+
+                <p>
+
+                    Manage your professional information and mentoring details.
+
+                </p>
+
+            </div>
+
+            <button class="edit-btn">
+
+                Edit Profile
+
+            </button>
+
+        </header>
+
+        <!-- ================= PROFILE CARD ================= -->
+
+        <section class="profile-card">
+
+            <div class="profile-left">
+
+                <img src="../images/mentor.svg" alt="Mentor">
+
+              <h2 id="mentorName"></h2>
+
+<p id="mentorDesignation"></p>
+
+<span id="mentorDepartment"></span>
+
+            </div>
+
+            <div class="profile-right">
+
+                <div class="info-grid">
+
+                    <div class="info-box">
+
+                        <label>Mentor ID</label>
+
+                        <h4 id="mentorId"></h4>
+
+                    </div>
+
+                    <div class="info-box">
+
+                        <label>Email</label>
+
+                        <h4 id="mentorEmail"></h4>
+
+                    </div>
+
+                    <div class="info-box">
+
+                        <label>Phone</label>
+
+                        <h4 id="mentorPhone"></h4>
+
+                    </div>
+
+                    <div class="info-box">
+
+                        <label>Experience</label>
+
+                        <h4>12 Years</h4>
+
+                    </div>
+
+                </div>
+
+                                <!-- ================= ABOUT ================= -->
+
+                <div class="about-section">
+
+                    <h3>
+
+                        About
+
+                    </h3>
+
+                    <p>
+
+                        Faculty Mentor with over 12 years of teaching experience in Computer Science.
+                        Passionate about guiding students in career planning, internships,
+                        resume development and technical interview preparation.
+
+                    </p>
+
+                </div>
+
+
+                <!-- ================= EXPERTISE ================= -->
+
+                <div class="expertise-section">
+
+                    <h3>
+
+                        Areas of Expertise
+
+                    </h3>
+
+                    <div class="skills">
+
+                        <span>Data Structures</span>
+
+                        <span>Algorithms</span>
+
+                        <span>Java</span>
+
+                        <span>Python</span>
+
+                        <span>Database Systems</span>
+
+                        <span>Career Guidance</span>
+
+                        <span>Resume Review</span>
+
+                        <span>Mock Interviews</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= AVAILABILITY ================= -->
+
+                <div class="availability">
+
+                    <h3>
+
+                        Availability
+
+                    </h3>
+
+                    <div class="availability-grid">
+
+                        <div class="info-box">
+
+    <label>Working Days</label>
+
+    <h4 id="workingDays"></h4>
+
+</div>
+
+
+<div class="info-box">
+
+    <label>Office Hours</label>
+
+    <h4 id="officeHours"></h4>
+
+</div>
+
+                        <div class="info-box">
+
+                            <label>Assigned Students</label>
+
+                            <h4 id="assignedStudents"></h4>
+
+                        </div>
+
+                        <div class="info-box">
+
+                            <label>Meetings This Month</label>
+
+                            <h4 id="meetingCount"></h4>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                                <!-- ================= PROFILE SUMMARY ================= -->
+
+                <section class="summary-grid">
+
+                    <div class="summary-card">
+
+                        <h3>Students Mentored</h3>
+
+                        <h2>42</h2>
+
+                        <p>Currently Assigned</p>
+
+                    </div>
+
+                    <div class="summary-card">
+
+                        <h3>Resume Reviews</h3>
+
+                        <h2 id="reviewCount"></h2>
+
+                        <p>Completed</p>
+
+                    </div>
+
+                    <div class="summary-card">
+
+                        <h3>Meetings Conducted</h3>
+
+                        <h2 id="totalMeetings"></h2>
+
+                        <p>Overall Sessions</p>
+
+                    </div>
+
+                    <div class="summary-card">
+
+                        <h3>Average Rating</h3>
+
+                        <h2>4.9</h2>
+
+                        <p>Student Feedback</p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ================= RECENT ACTIVITY ================= -->
+
+                <section class="activity-section">
+
+                    <h3>
+
+                        Recent Activity
+
+                    </h3>
+
+                    <div class="activity-list">
+
+                        <div class="activity-list" id="activityList">
+
+</div>
+
+                        <div class="activity-item">
+
+                            <h4>Conducted Career Guidance Session</h4>
+
+                            <span>Yesterday • 02:30 PM</span>
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            <h4>Uploaded Interview Preparation Guide</h4>
+
+                            <span>18 Jul 2026</span>
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            <h4>Scheduled 4 New Student Meetings</h4>
+
+                            <span>17 Jul 2026</span>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/mentor-profile.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDC Opportunities | AscendED</title>
+
+    <link rel="stylesheet" href="../css/cdc-opportunities.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+
+                    <h2>AscendED</h2>
+
+                </div>
+
+                <nav>
+                    <a href="cdc-dashboard.html">
+                        Dashboard
+                    </a>
+
+                    <a href="cdc-students.html">
+                        Students
+                    </a>
+
+                    <a href="cdc-mentors.html">
+                        Mentors
+                    </a>
+
+                    <a href="cdc-opportunities.html" class="active">
+                        Opportunities
+                    </a>
+
+                    <a href="cdc-messages.html">
+                        Messages
+                    </a>
+
+                    <a href="cdc-analytics.html">
+                        Analytics
+                    </a>
+
+                    <a href="cdc-announcements.html">
+                        Announcements
+                    </a>
+
+                    <a href="cdc-reports.html">
+                        Reports
+                    </a>
+
+                    <a href="cdc-profile.html">
+                        Profile
+                    </a>
+
+                    <a href="cdc-settings.html">
+                        Settings
+                    </a>
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+
+                Logout
+
+            </a>
+
+        </aside>
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="content">
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>
+
+                        Opportunity Management
+
+                    </h1>
+
+                    <p>
+
+                        Publish internships, placements and training opportunities for eligible students.
+
+                    </p>
+
+                </div>
+
+                <a href="create-opportunity.html" class="primary-btn">
+                    Create Opportunity
+                </a>
+
+            </header>
+
+            <!-- ================= FILTERS ================= -->
+
+            <section class="toolbar">
+
+                <input type="text" placeholder="Search Company or Job Role">
+
+                <select>
+
+                    <option>All Companies</option>
+
+                    <option>Google</option>
+
+                    <option>Microsoft</option>
+
+                    <option>Amazon</option>
+
+                    <option>Adobe</option>
+
+                </select>
+
+                <select>
+
+                    <option>Opportunity Type</option>
+
+                    <option>Internship</option>
+
+                    <option>Full-Time</option>
+
+                    <option>Training</option>
+
+                </select>
+
+                <select>
+
+                    <option>Status</option>
+
+                    <option>Live</option>
+
+                    <option>Draft</option>
+
+                    <option>Closed</option>
+
+                </select>
+
+            </section>
+
+            <!-- ================= OPPORTUNITIES TABLE ================= -->
+
+            <section class="table-card">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Company</th>
+
+                            <th>Role</th>
+
+                            <th>Type</th>
+
+                            <th>Eligible</th>
+
+                            <th>Applications</th>
+
+                            <th>Deadline</th>
+
+                            <th>Status</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="opportunityTable">
+
+
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!-- ================= SUMMARY ================= -->
+
+            <section class="summary-grid">
+
+                <div class="summary-card">
+
+                    <h3>Total Opportunities</h3>
+
+                    <h2>24</h2>
+
+                    <p>Published This Session</p>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <h3>Live Openings</h3>
+
+                    <h2>16</h2>
+
+                    <p>Currently Accepting Applications</p>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <h3>Total Applications</h3>
+
+                    <h2>2,483</h2>
+
+                    <p>Across All Opportunities</p>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <h3>Companies Visited</h3>
+
+                    <h2>31</h2>
+
+                    <p>Current Academic Year</p>
+
+                </div>
+
+            </section>
+
+            <!-- ================= PAGINATION ================= -->
+
+            <div class="pagination">
+
+                <button class="page-btn active">
+
+                    1
+
+                </button>
+
+                <button class="page-btn">
+
+                    2
+
+                </button>
+
+                <button class="page-btn">
+
+                    3
+
+                </button>
+
+                <button class="page-btn">
+
+                    Next
+
+                </button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/cdc-opportunities.js"></script>
+
+</body>
+
+</html>

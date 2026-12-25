@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assigned Students | AscendED</title>
+
+    <link rel="stylesheet" href="../css/assigned-students.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+<script src="../js/assigned-students.js"></script>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+
+                    <h2>AscendED</h2>
+
+                </div>
+
+                <nav>
+
+                    <a href="mentor-dashboard.html">
+                        Dashboard
+                    </a>
+
+                    <a href="assigned-students.html" class="active">
+                        Assigned Students
+                    </a>
+
+                    <a href="resume-reviews.html">
+                        Resume Reviews
+                    </a>
+
+                    <a href="meetings.html">
+                        Meetings
+                    </a>
+
+                    <a href="resources.html">
+                        Resources
+                    </a>
+
+                    <a href="mentor-messages.html">
+                        Messages
+                    </a>
+
+                    <a href="mentor-profile.html">
+                        Profile
+                    </a>
+
+                    <a href="mentor-settings.html">
+                        Settings
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+
+                Logout
+
+            </a>
+
+        </aside>
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="content">
+
+            <!-- ================= PAGE HEADER ================= -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>Assigned Students</h1>
+
+                    <p>
+
+                        Monitor student progress, review resumes and schedule mentoring sessions.
+
+                    </p>
+
+                </div>
+
+                <button class="export-btn">
+
+                    Export List
+
+                </button>
+
+            </header>
+
+            <!-- ================= FILTER BAR ================= -->
+
+            <section class="toolbar">
+
+                <input type="text" placeholder="Search by student name or Student ID">
+
+                <select>
+
+                    <option>All Years</option>
+
+                    <option>1st Year</option>
+
+                    <option>2nd Year</option>
+
+                    <option>3rd Year</option>
+
+                    <option>4th Year</option>
+
+                </select>
+
+                <select>
+
+                    <option>All Branches</option>
+
+                    <option>Computer Science</option>
+
+                    <option>Information Technology</option>
+
+                    <option>Electronics</option>
+
+                    <option>AI & DS</option>
+
+                </select>
+
+                <select>
+
+                    <option>All Students</option>
+
+                    <option>High Readiness</option>
+
+                    <option>Needs Attention</option>
+
+                </select>
+
+            </section>
+
+            <!-- ================= STUDENT GRID ================= -->
+
+            
+<section class="students-grid" id="studentsContainer">
+
+</section>
+            <!-- ================= PAGINATION ================= -->
+
+            <div class="pagination">
+
+                <button class="page-btn active">1</button>
+
+                <button class="page-btn">2</button>
+
+                <button class="page-btn">3</button>
+
+                <button class="page-btn">Next</button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

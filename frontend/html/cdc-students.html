@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDC Students | AscendED</title>
+
+    <link rel="stylesheet" href="../css/cdc-students.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+<script src="../js/cdc-students.js"></script>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+
+                    <h2>AscendED</h2>
+
+                </div>
+
+                <nav>
+
+                    <a href="cdc-dashboard.html">
+
+                        Dashboard
+
+                    </a>
+
+                    <a href="cdc-students.html" class="active">
+
+                        Students
+
+                    </a>
+
+                    <a href="cdc-mentors.html">
+
+                        Mentors
+
+                    </a>
+
+                    <a href="cdc-opportunities.html">
+
+                        Opportunities
+
+                    </a>
+
+                    <a href="cdc-messages.html">
+                        Messages
+                    </a>
+
+                    <a href="cdc-analytics.html">
+
+                        Analytics
+
+                    </a>
+
+                    <a href="cdc-announcements.html">
+
+                        Announcements
+
+                    </a>
+
+                    <a href="cdc-reports.html">
+
+                        Reports
+
+                    </a>
+
+                    <a href="cdc-profile.html">
+
+                        Profile
+
+                    </a>
+
+                    <a href="cdc-settings.html">
+
+                        Settings
+
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+
+                Logout
+
+            </a>
+
+        </aside>
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="content">
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>
+
+                        Student Management
+
+                    </h1>
+
+                    <p>
+
+                        Manage student records, mentor allocation, academic progress and career readiness.
+
+                    </p>
+
+                </div>
+
+                <button class="primary-btn">
+
+                    Add Student
+
+                </button>
+
+            </header>
+
+            <!-- ================= TOOLBAR ================= -->
+
+            <section class="toolbar">
+
+                <input id="searchStudent" type="text" placeholder="Search Student Name or Student ID">
+
+                <select id="departmentFilter">
+
+                    <option>All Departments</option>
+                    <option>Computer Science</option>
+                    <option>Information Technology</option>
+                    <option>Electronics</option>
+                    <option>Mechanical</option>
+
+                </select>
+
+                <select id="yearFilter">
+
+                    <option>All Years</option>
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+
+                </select>
+
+                <select id="mentorFilter">
+
+                    <option>Mentor Status</option>
+                    <option>Assigned</option>
+                    <option>Unassigned</option>
+
+                </select>
+
+            </section>
+
+            <!-- ================= STUDENT RECORDS ================= -->
+
+            <section class="table-card">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Student ID</th>
+
+                            <th>Name</th>
+
+                            <th>Department</th>
+
+                            <th>Year</th>
+
+                            <th>CGPA</th>
+
+                            <th>Assigned Mentor</th>
+
+                            <th>Career Score</th>
+
+                            <th>Status</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="studentTableBody">
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            </section> <!-- table-card end -->
+
+
+            <!-- Assign Mentor Modal -->
+
+            <div id="mentorModal" class="modal">
+
+                <div class="modal-content">
+
+                    <h2>Assign Mentor</h2>
+
+                    <p id="selectedStudent"></p>
+
+
+                    <select id="mentorSelect">
+
+                        <option value="">
+                            Select Mentor
+                        </option>
+
+                    </select>
+
+
+                    <div class="modal-buttons">
+
+                        <button id="cancelAssign">
+                            Cancel
+                        </button>
+
+
+                        <button id="confirmAssign">
+                            Assign
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ================= STUDENT SUMMARY ================= -->
+
+            <section class="summary-grid">
+
+                <div class="summary-card">
+
+                    <h3>Total Students</h3>
+
+                    <h2>1,248</h2>
+
+                    <p>Registered</p>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <h3>Assigned Mentors</h3>
+
+                    <h2>1,172</h2>
+
+                    <p>93.9% Students</p>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <h3>Pending Assignment</h3>
+
+                    <h2>76</h2>
+
+                    <p>Awaiting Allocation</p>
+
+                </div>
+
+                <div class="summary-card">
+
+                    <h3>Average Career Score</h3>
+
+                    <h2>84%</h2>
+
+                    <p>Institution Average</p>
+
+                </div>
+
+            </section>
+
+            <!-- ================= PAGINATION ================= -->
+
+            <div class="pagination">
+
+                <button class="page-btn active">
+
+                    1
+
+                </button>
+
+                <button class="page-btn">
+
+                    2
+
+                </button>
+
+                <button class="page-btn">
+
+                    3
+
+                </button>
+
+                <button class="page-btn">
+
+                    4
+
+                </button>
+
+                <button class="page-btn">
+
+                    Next
+
+                </button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

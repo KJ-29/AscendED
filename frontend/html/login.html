@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | AscendED</title>
+
+    <link rel="stylesheet" href="../css/login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+
+
+<body>
+
+    <header>
+
+        <div class="logo">
+
+            <a href="index.html">AscendED</a>
+
+        </div>
+
+    </header>
+
+
+
+    <section class="main">
+
+        <div class="card">
+
+            <!-- <p class="tag">
+
+                LOGIN PORTAL
+
+            </p> -->
+
+            <h1>
+
+                  Sign In
+
+            </h1>
+
+            <p class="sub">
+
+                Sign in using your assigned ID to continue.
+
+            </p>
+
+
+
+            <!-- ROLE -->
+
+            <div class="role">
+
+                <button type="button" class="active" id="studentBtn">
+
+                    Student
+
+                </button>
+
+                <button type="button" id="mentorBtn">
+
+                    Mentor
+
+                </button>
+
+                <button type="button" id="cdcBtn">
+
+                    CDC
+
+                </button>
+
+            </div>
+
+
+
+            <!-- LOGIN FORM -->
+
+            <form id="loginForm">
+
+                <label id="idLabel">
+
+                    Student ID
+
+                </label>
+
+                <input type="text" id="idInput" placeholder="Enter Student ID">
+
+
+                <label>
+
+                    Password
+
+                </label>
+
+                <input type="password" id="password"  placeholder="Enter Password">
+
+                <div class="option">
+
+                    <div class="remember">
+
+                        <input type="checkbox" id="remember">
+
+                        <label for="remember">
+
+                            Remember Me
+
+                        </label>
+
+                    </div>
+
+                    <a href="#">
+
+                        Forgot Password?
+
+                    </a>
+
+                </div>
+
+
+                <button type="submit" class="loginbtn">
+
+                    Login
+
+                </button>
+
+            </form>
+
+
+
+            <div class="line"></div>
+
+
+
+            <div class="help">
+
+                <h3>
+
+                    Need help signing in?
+
+                </h3>
+
+                <ul>
+
+                    <li>
+
+                        Students: Contact your CDC if you've forgotten your Student ID or password.
+
+                    </li>
+
+                    <li>
+
+                        Mentors: Use the Mentor ID assigned by your CDC.
+
+                    </li>
+
+                    <li>
+
+                        CDC Members: Login using your official CDC ID.
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <a href="index.html" class="back">
+
+                ← Back to Home
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <script src="../js/login.js"></script>
+
+</body>
+
+</html>
+

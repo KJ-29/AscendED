@@ -1,0 +1,783 @@
+/* ================= GOOGLE FONT ================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Manrope',sans-serif;
+}
+
+:root{
+
+    --primary:#1E3A8A;
+    --primary-dark:#163170;
+    --primary-light:#EEF4FF;
+
+    --bg:#F6F8FC;
+    --card:#FFFFFF;
+
+    --text:#1F2937;
+    --grey:#6B7280;
+
+    --border:#E5E7EB;
+
+    --shadow:0 8px 22px rgba(15,23,42,.05);
+
+}
+
+body{
+
+    background:var(--bg);
+    color:var(--text);
+
+}
+
+
+/* ================= LAYOUT ================= */
+
+.container{
+
+    display:flex;
+    min-height:100vh;
+
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+
+    width:245px;
+    height:100vh;
+
+    position:fixed;
+    left:0;
+    top:0;
+
+    background:#fff;
+
+    border-right:1px solid var(--border);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:20px 18px;
+
+}
+
+.logo{
+
+    margin-bottom:28px;
+
+}
+
+.logo h2{
+
+    font-size:26px;
+    font-weight:800;
+    color:var(--primary);
+
+}
+
+.sidebar nav{
+
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+
+}
+
+.sidebar nav a{
+
+    text-decoration:none;
+
+    color:var(--grey);
+
+    padding:10px 14px;
+
+    border-radius:10px;
+
+    font-size:14px;
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.sidebar nav a:hover{
+
+    background:var(--primary-light);
+
+    color:var(--primary);
+
+}
+
+.sidebar nav a.active{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+.logout{
+
+    text-decoration:none;
+
+    text-align:center;
+
+    background:#F3F4F6;
+
+    color:#374151;
+
+    padding:10px;
+
+    border-radius:10px;
+
+    font-size:14px;
+    font-weight:600;
+
+}
+
+
+/* ================= CONTENT ================= */
+
+.content{
+
+    flex:1;
+
+    margin-left:245px;
+
+    padding:22px;
+
+}
+
+
+/* ================= TOPBAR ================= */
+
+.topbar{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:24px;
+
+}
+
+.topbar h1{
+
+    font-size:30px;
+    font-weight:800;
+
+    margin-bottom:6px;
+
+}
+
+.topbar p{
+
+    font-size:13px;
+    color:var(--grey);
+
+    line-height:1.6;
+
+}
+
+.profile-top{
+
+    display:flex;
+    align-items:center;
+    gap:14px;
+
+}
+
+.notify{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+
+    background:#fff;
+
+    border-radius:12px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:var(--shadow);
+
+    cursor:pointer;
+
+}
+
+.notify img{
+
+    width:20px;
+
+}
+
+.avatar{
+
+    width:46px;
+    height:46px;
+
+    border-radius:50%;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+}
+
+.avatar img{
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+}
+
+
+/* ================= COMMON CARD ================= */
+
+.card,
+.profile-card{
+
+    background:#fff;
+
+    border:1px solid var(--border);
+
+    border-radius:14px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s;
+
+}
+
+.card:hover,
+.profile-card:hover{
+
+    border-color:#D8E3FF;
+
+    transform:translateY(-2px);
+
+}
+
+/* ================= PROFILE SUMMARY ================= */
+
+.profile-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.student-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.student-info img{
+
+    width:95px;
+    height:95px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    box-shadow:var(--shadow);
+
+}
+
+.student-info h2{
+
+    font-size:26px;
+
+    margin-bottom:6px;
+
+}
+
+.student-info p{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+    margin-bottom:8px;
+
+}
+
+.student-info span{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    background:var(--primary-light);
+
+    color:var(--primary);
+
+    font-size:12px;
+
+    font-weight:600;
+
+}
+
+.edit-btn{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:11px 22px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.edit-btn:hover{
+
+    background:var(--primary-dark);
+
+}
+
+
+/* ================= SECTION TITLE ================= */
+
+.title{
+
+    margin-bottom:18px;
+
+}
+
+.title h3{
+
+    font-size:17px;
+
+    font-weight:700;
+
+}
+
+
+/* ================= FORM GRID ================= */
+
+.details-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px 22px;
+
+}
+
+.field{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.field label{
+
+    font-size:13px;
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+    color:var(--text);
+
+}
+
+.field input,
+.field select{
+
+    width:100%;
+
+    padding:11px 14px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:13px;
+
+    transition:.25s;
+
+    background:#fff;
+
+}
+
+.field input:focus,
+.field select:focus{
+
+    border-color:var(--primary);
+
+}
+
+.field input[readonly]{
+
+    background:#F9FAFB;
+
+    color:#6B7280;
+
+}
+
+
+/* ================= TEXTAREA ================= */
+
+textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    resize:vertical;
+
+    outline:none;
+
+    font-size:13px;
+
+    line-height:1.7;
+
+    transition:.25s;
+
+}
+
+textarea:focus{
+
+    border-color:var(--primary);
+
+}
+
+
+/* ================= RESUME ================= */
+
+.resume-box{
+
+    border:2px dashed #D6DCE8;
+
+    border-radius:12px;
+
+    padding:24px;
+
+    text-align:center;
+
+    background:#FAFBFF;
+
+}
+
+.resume-box p{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+    margin-bottom:18px;
+
+    line-height:1.7;
+
+}
+
+.resume-box input{
+
+    font-size:13px;
+
+}
+
+
+/* ================= SAVE BUTTON ================= */
+
+.save-section{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    margin:30px 0 10px;
+
+}
+
+.save-btn{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:12px 28px;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.save-btn:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/* ================= INPUT EFFECTS ================= */
+
+input,
+select,
+textarea{
+
+    transition:.25s;
+
+}
+
+input:hover,
+select:hover,
+textarea:hover{
+
+    border-color:#CBD5E1;
+
+}
+
+input::placeholder,
+textarea::placeholder{
+
+    color:#9CA3AF;
+
+}
+
+
+/* ================= BUTTON EFFECTS ================= */
+
+.edit-btn,
+.save-btn,
+.notify{
+
+    transition:.25s;
+
+}
+
+.edit-btn:hover,
+.save-btn:hover{
+
+    transform:translateY(-1px);
+
+}
+
+.notify:hover{
+
+    background:var(--primary-light);
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .student-info h2{
+
+        font-size:22px;
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .details-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        width:220px;
+
+    }
+
+    .content{
+
+        margin-left:220px;
+
+    }
+
+    .topbar{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:16px;
+
+    }
+
+    .profile-card{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:20px;
+
+    }
+
+    .student-info{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .student-info img{
+
+        width:80px;
+
+        height:80px;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .content{
+
+        margin-left:0;
+
+        padding:16px;
+
+    }
+
+    .topbar h1{
+
+        font-size:24px;
+
+    }
+
+    .card,
+    .profile-card{
+
+        padding:16px;
+
+    }
+
+    .save-section{
+
+        justify-content:center;
+
+    }
+
+    .save-btn{
+
+        width:100%;
+
+    }
+
+}
+
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+
+    width:7px;
+
+    height:7px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#F1F5F9;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#CBD5E1;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#94A3B8;
+
+}
+
+
+/* ================= CARD HOVER ================= */
+
+.card,
+.profile-card{
+
+    transition:.25s;
+
+}
+
+.card:hover,
+.profile-card:hover{
+
+    box-shadow:0 12px 28px rgba(15,23,42,.08);
+
+}

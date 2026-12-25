@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Opportunities | AscendED</title>
+
+    <link rel="stylesheet" href="../css/opportunities.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                <h2>AscendED</h2>
+            </div>
+
+            <nav>
+
+                <a href="student-dashboard.html">
+                    Dashboard
+                </a>
+
+                <a href="profile.html">
+                    My Profile
+                </a>
+
+                <a href="mentor.html">
+                    My Mentor
+                </a>
+
+                <a href="opportunities.html" class="active">
+                    Opportunities
+                </a>
+
+                <a href="student-applied.html">
+                    Applied Opportunities
+                </a>
+
+                <a href="messages.html">
+                    Messages
+                </a>
+
+                <a href="settings.html">
+                    Settings
+                </a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="content">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Opportunities</h1>
+
+                <p>
+                    Explore career opportunities based on your profile and eligibility.
+                </p>
+
+            </div>
+
+            <div class="profile">
+
+                <button class="notify">
+                    <img src="../images/bell.svg" alt="Notifications">
+                </button>
+
+                <div class="avatar">
+                    <img src="../images/iconn.svg" alt="Student">
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= FILTERS ================= -->
+
+        <section class="filters">
+
+            <select id="opportunityTypeFilter">
+
+                <option value="">
+                    All Opportunities
+                </option>
+
+                <option value="Internship">
+                    Internships
+                </option>
+
+                <option value="Full Time">
+                    Full-Time
+                </option>
+
+            </select>
+
+
+            <select id="companyFilter">
+
+                <option value="">
+                    All Companies
+                </option>
+
+                <option value="EY">
+                    EY
+                </option>
+
+                <option value="TCS">
+                    TCS
+                </option>
+
+                <option value="Deloitte">
+                    Deloitte
+                </option>
+
+                <option value="Infosys">
+                    Infosys
+                </option>
+
+            </select>
+
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search opportunity...">
+
+        </section>
+
+
+        <!-- ================= ELIGIBLE OPPORTUNITIES ================= -->
+
+        <section
+            class="opportunities-grid"
+            id="opportunityContainer">
+        </section>
+
+
+        <!-- ================= SAVED OPPORTUNITIES ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+                    Saved Opportunities
+                </h3>
+
+                <a href="student-saved.html">
+                    View All
+                </a>
+
+            </div>
+
+            <div
+                class="saved-list"
+                id="savedContainer">
+            </div>
+
+        </section>
+
+
+        <!-- ================= RECENT ANNOUNCEMENTS ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+                    Recent Announcements
+                </h3>
+
+                <a href="#">
+                    View All
+                </a>
+
+            </div>
+
+
+            <div class="announcement-list">
+
+                <div class="announcement-item">
+
+                    <div>
+
+                        <h4>
+                            TCS Graduate Hiring Drive
+                        </h4>
+
+                        <p>
+                            Applications are open for eligible final-year Computer Science students.
+                        </p>
+
+                    </div>
+
+                    <span>
+                        21 Sep 2026
+                    </span>
+
+                </div>
+
+
+                <div class="announcement-item">
+
+                    <div>
+
+                        <h4>
+                            Deloitte Technology Internship
+                        </h4>
+
+                        <p>
+                            Eligible Information Technology students can apply for the internship opportunity.
+                        </p>
+
+                    </div>
+
+                    <span>
+                        20 Sep 2026
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CLOSED OPPORTUNITIES ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+                    Recently Closed
+                </h3>
+
+            </div>
+
+
+            <div class="closed-list">
+
+                <div class="closed-item">
+
+                    <div>
+
+                        <h4>
+                            Deloitte Summer Internship
+                        </h4>
+
+                        <p>
+                            Applications Closed • 10 August 2026
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="closed-item">
+
+                    <div>
+
+                        <h4>
+                            Flipkart GRiD Challenge
+                        </h4>
+
+                        <p>
+                            Registration Closed • 5 August 2026
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= LOAD MORE ================= -->
+
+        <div class="load-more">
+
+            <button type="button">
+                Load More Opportunities
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- ================= OPPORTUNITY MODAL ================= -->
+
+<div
+    id="opportunityModal"
+    class="modal">
+
+    <div class="modal-content">
+
+        <span id="closeModal">
+            &times;
+        </span>
+
+        <h2 id="modalCompany"></h2>
+
+        <p>
+            <strong>Role:</strong>
+            <span id="modalRole"></span>
+        </p>
+
+        <p>
+            <strong>Department:</strong>
+            <span id="modalDepartment"></span>
+        </p>
+
+        <p>
+            <strong>CGPA:</strong>
+            <span id="modalCgpa"></span>
+        </p>
+
+        <p>
+            <strong>Location:</strong>
+            <span id="modalLocation"></span>
+        </p>
+
+        <p>
+            <strong>Deadline:</strong>
+            <span id="modalDeadline"></span>
+        </p>
+
+        <p>
+            <strong>Type:</strong>
+            <span id="modalType"></span>
+        </p>
+
+        <p>
+            <strong>Status:</strong>
+            <span id="modalStatus"></span>
+        </p>
+
+        <p id="modalDescription"></p>
+
+    </div>
+
+</div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="../js/common.js"></script>
+<script src="../js/opportunities.js"></script>
+
+</body>
+
+</html>

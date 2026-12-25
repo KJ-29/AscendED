@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | AscendED</title>
+
+    <link rel="stylesheet" href="../css/settings.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+<script src="../js/settings.js"></script>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+
+                <h2>
+
+                    AscendED
+
+                </h2>
+
+            </div>
+
+            <nav>
+
+                <a href="student-dashboard.html">
+
+                    Dashboard
+
+                </a>
+
+                <a href="profile.html">
+
+                    My Profile
+
+                </a>
+
+                <a href="mentor.html">
+
+                    My Mentor
+
+                </a>
+
+                <a href="opportunities.html">
+
+                    Opportunities
+
+                </a>
+
+                <a href="student-applied.html">
+    Applied Opportunities
+</a>
+
+                <a href="messages.html">
+
+                    Messages
+
+                </a>
+
+                <a href="settings.html" class="active">
+
+                    Settings
+
+                </a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+
+            Logout
+
+        </a>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="content">
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Settings
+
+                </h1>
+
+                <p>
+
+                    Manage your account preferences and notification settings.
+
+                </p>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ================= ACCOUNT ================= -->
+
+        <section class="card">
+
+            <h2>
+
+                Account Information
+
+            </h2>
+
+            <div class="settings-grid">
+
+                <div>
+
+                    <label>
+
+                        Student ID
+
+                    </label>
+
+                    <input type="text" id="studentId" readonly>
+
+                </div>
+
+                <div>
+
+                    <label>
+
+                        Enrollment Number
+
+                    </label>
+
+                    <input type="text" id="enrollmentNo" readonly>
+
+                </div>
+
+                <div>
+
+                    <label>
+
+                        Registered Email
+
+                    </label>
+
+                    <input type="email" id="email">
+
+                </div>
+
+                <div>
+
+                    <label>
+
+                        Mobile Number
+
+                    </label>
+
+                    <input type="text" id="phone">
+
+                </div>
+
+            </div>
+
+        </section>
+                <!-- ================= CHANGE PASSWORD ================= -->
+
+        <section class="card">
+
+            <h2>
+
+                Change Password
+
+            </h2>
+
+            <div class="settings-grid">
+
+                <div>
+
+                    <label>
+
+                        Current Password
+
+                    </label>
+
+                    <input type="password" placeholder="Enter current password">
+
+                </div>
+
+                <div>
+
+                    <label>
+
+                        New Password
+
+                    </label>
+
+                    <input type="password" placeholder="Enter new password">
+
+                </div>
+
+                <div>
+
+                    <label>
+
+                        Confirm Password
+
+                    </label>
+
+                    <input type="password" placeholder="Confirm new password">
+
+                </div>
+
+            </div>
+
+            <button class="primary-btn">
+
+                Update Password
+
+            </button>
+
+        </section>
+
+
+
+        <!-- ================= NOTIFICATIONS ================= -->
+
+        <section class="card">
+
+            <h2>
+
+                Notification Preferences
+
+            </h2>
+
+            <div class="toggle">
+
+                <div>
+
+                    <h4>
+
+                        Opportunity Notifications
+
+                    </h4>
+
+                    <p>
+
+                        Receive alerts when new eligible opportunities are posted.
+
+                    </p>
+
+                </div>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+            <div class="toggle">
+
+                <div>
+
+                    <h4>
+
+                        Mentor Messages
+
+                    </h4>
+
+                    <p>
+
+                        Receive notifications for new mentor messages.
+
+                    </p>
+
+                </div>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+            <div class="toggle">
+
+                <div>
+
+                    <h4>
+
+                        Session Reminders
+
+                    </h4>
+
+                    <p>
+
+                        Get reminders before scheduled mentor meetings.
+
+                    </p>
+
+                </div>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+            <div class="toggle">
+
+                <div>
+
+                    <h4>
+
+                        CDC Announcements
+
+                    </h4>
+
+                    <p>
+
+                        Stay updated with official notices from your Career Development Cell.
+
+                    </p>
+
+                </div>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= PRIVACY ================= -->
+
+        <section class="card">
+
+            <h2>
+
+                Privacy Settings
+
+            </h2>
+
+            <div class="toggle">
+
+                <div>
+
+                    <h4>
+
+                        Share Resume with Mentor
+
+                    </h4>
+
+                    <p>
+
+                        Allow your assigned mentor to access your latest uploaded resume.
+
+                    </p>
+
+                </div>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+            <div class="toggle">
+
+                <div>
+
+                    <h4>
+
+                        Share Profile with CDC
+
+                    </h4>
+
+                    <p>
+
+                        Allow the Career Development Cell to access your academic profile for opportunity recommendations.
+
+                    </p>
+
+                </div>
+
+                <input type="checkbox" checked>
+
+            </div>
+
+        </section>
+                <!-- ================= HELP & SUPPORT ================= -->
+
+        <section class="card">
+
+            <h2>
+
+                Help & Support
+
+            </h2>
+
+            <div class="support-item">
+
+                <h4>
+
+                    Contact Career Development Cell
+
+                </h4>
+
+                <p>
+
+                    cdc@college.edu
+
+                </p>
+
+            </div>
+
+            <div class="support-item">
+
+                <h4>
+
+                    Technical Support
+
+                </h4>
+
+                <p>
+
+                    support@ascended.edu
+
+                </p>
+
+            </div>
+
+            <div class="support-item">
+
+                <h4>
+
+                    Frequently Asked Questions
+
+                </h4>
+
+                <a href="#">
+
+                    View FAQs
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="card">
+
+            <h2>
+
+                About AscendED
+
+            </h2>
+
+            <p>
+
+                AscendED is an institutional career development platform designed to connect students, faculty mentors and the Career Development Cell. The platform supports mentorship, career planning, resume reviews and placement opportunities throughout a student's academic journey.
+
+            </p>
+
+            <p>
+
+                <strong>
+
+                    Version:
+
+                </strong>
+
+                1.0.0
+
+            </p>
+
+        </section>
+
+
+
+        <!-- ================= DANGER ZONE ================= -->
+
+        <section class="card danger">
+
+            <h2>
+
+                Account Actions
+
+            </h2>
+
+            <p>
+
+                You can securely sign out of your account from this device.
+
+            </p>
+
+            <div class="danger-buttons">
+
+                <button class="save-btn">
+
+                    Save Settings
+
+                </button>
+
+                <button class="logout-btn">
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+
+</html>

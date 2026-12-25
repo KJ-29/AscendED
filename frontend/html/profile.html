@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | AscendED</title>
+
+    <link rel="stylesheet" href="../css/profile.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+<script src="../js/profile.js"></script>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+
+                <h2>
+
+                    AscendED
+
+                </h2>
+
+            </div>
+
+            <nav>
+
+                <a href="student-dashboard.html">
+
+                    Dashboard
+
+                </a>
+
+                <a href="profile.html" class="active">
+
+                    My Profile
+
+                </a>
+
+                <a href="mentor.html">
+
+                    My Mentor
+
+                </a>
+
+                <a href="opportunities.html">
+
+                    Opportunities
+
+                </a>
+
+                <a href="student-applied.html">
+    Applied Opportunities
+</a>
+
+                <a href="messages.html">
+
+                    Messages
+
+                </a>
+
+                <a href="settings.html">
+
+                    Settings
+
+                </a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+
+            Logout
+
+        </a>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="content">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>
+
+                    My Profile
+
+                </h1>
+
+                <p>
+
+                    Keep your profile updated to receive better mentor recommendations and relevant placement opportunities.
+
+                </p>
+
+            </div>
+
+            <div class="profile-top">
+
+                <button class="notify">
+
+                    <img src="../images/bell.svg" alt="Notifications">
+
+                </button>
+
+                <div class="avatar">
+
+                    <img src="../images/iconn.svg" alt="Student">
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ================= PROFILE SUMMARY ================= -->
+
+        <section class="profile-card">
+
+            <div class="student-info">
+
+                <img src="../images/iconn.svg" alt="Student">
+
+                <div>
+
+                    <h2 id="profileName"></h2>
+
+<p id="profileStudentId"></p>
+
+                    <span>
+
+                        B.Tech • Computer Science Engineering • 2nd Year
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <button class="edit-btn">
+
+                Edit Profile
+
+            </button>
+
+        </section>
+
+
+
+        <!-- ================= PERSONAL DETAILS ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+
+                    Personal Details
+
+                </h3>
+
+            </div>
+
+            <div class="details-grid">
+
+                <div class="field">
+
+                    <label>
+
+                        Full Name
+
+                    </label>
+
+                    <input id="fullName" type="text" value="Khushi Jain">
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        Email Address
+
+                    </label>
+
+                    <input id="email" type="email"
+                        value="khushi@email.com">
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        Phone Number
+
+                    </label>
+
+                    <input id="phone" type="text"
+                        value="+91 9876543210">
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        Date of Birth
+
+                    </label>
+
+                    <input type="date">
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        Gender
+
+                    </label>
+
+                    <select>
+
+                        <option selected>
+
+                            Female
+
+                        </option>
+
+                        <option>
+
+                            Male
+
+                        </option>
+
+                        <option>
+
+                            Other
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        City
+
+                    </label>
+
+                    <input type="text"
+                        placeholder="Enter your city">
+
+                </div>
+
+            </div>
+
+        </section>
+
+                <!-- ================= ACADEMIC DETAILS ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+
+                    Academic Details
+
+                </h3>
+
+            </div>
+
+            <div class="details-grid">
+
+                <div class="field">
+
+                    <label>
+
+                        Enrollment Number
+
+                    </label>
+
+                    <input type="text" id="enrollmentNo" value="23CSE1045" readonly>
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        Student ID
+
+                    </label>
+
+                    <input type="text" value="ST20260018" readonly>
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        Branch
+
+                    </label>
+
+                    <input type="text" id="department" value="Computer Science Engineering">
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        Current Year
+
+                    </label>
+
+                    <select>
+
+                        <option>1st Year</option>
+                        <option selected>2nd Year</option>
+                        <option>3rd Year</option>
+                        <option>4th Year</option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        Semester
+
+                    </label>
+
+                    <select>
+
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option selected>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+
+                    </select>
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        CGPA
+
+                    </label>
+
+                    <input type="number" id="cgpa" step="0.01" placeholder="Enter CGPA">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= SKILLS ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+
+                    Skills
+
+                </h3>
+
+            </div>
+
+            <textarea rows="5"
+                placeholder="Example: Java, Python, C++, SQL, HTML, CSS, JavaScript, Spring Boot, Git, GitHub"></textarea>
+
+        </section>
+
+
+
+        <!-- ================= PROJECTS & EXPERIENCE ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+
+                    Projects & Experience
+
+                </h3>
+
+            </div>
+
+            <textarea rows="7"
+                placeholder="Mention your major projects, internships, hackathons, freelancing or practical experience. Include technologies used and GitHub links wherever applicable."></textarea>
+
+        </section>
+
+
+
+        <!-- ================= RESUME ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+
+                    Resume
+
+                </h3>
+
+            </div>
+
+            <div class="resume-box">
+
+                <p>
+
+                    Upload your latest resume in PDF format. Your mentor will review it and provide recommendations.
+
+                </p>
+
+                <input type="file" accept=".pdf">
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= PROFESSIONAL PROFILES ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+
+                    Professional Profiles
+
+                </h3>
+
+            </div>
+
+            <div class="details-grid">
+
+                <div class="field">
+
+                    <label>
+
+                        LinkedIn
+
+                    </label>
+
+                    <input type="url"
+                        placeholder="https://linkedin.com/in/your-profile">
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        GitHub
+
+                    </label>
+
+                    <input type="url"
+                        placeholder="https://github.com/your-username">
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        Portfolio Website
+
+                    </label>
+
+                    <input type="url"
+                        placeholder="https://yourportfolio.com">
+
+                </div>
+
+                <div class="field">
+
+                    <label>
+
+                        LeetCode
+
+                    </label>
+
+                    <input type="url"
+                        placeholder="https://leetcode.com/your-username">
+
+                </div>
+
+            </div>
+
+        </section>
+
+                <!-- ================= CERTIFICATIONS ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+
+                    Certifications
+
+                </h3>
+
+            </div>
+
+            <textarea rows="6"
+                placeholder="List your certifications with issuing organization and year."></textarea>
+
+        </section>
+
+
+
+        <!-- ================= ACHIEVEMENTS ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+
+                    Achievements & Positions of Responsibility
+
+                </h3>
+
+            </div>
+
+            <textarea rows="6"
+                placeholder="Mention hackathons, coding competitions, internships, leadership positions, scholarships, volunteering, etc."></textarea>
+
+        </section>
+
+
+
+        <!-- ================= CAREER PREFERENCES ================= -->
+
+        <section class="card">
+
+            <div class="title">
+
+                <h3>
+
+                    Career Preferences
+
+                </h3>
+
+            </div>
+
+            <div class="details-grid">
+
+                <div class="field">
+
+                    <label>
+
+                        Preferred Career Domain
+
+                    </label>
+
+                    <select>
+
+                        <option selected>
+
+                            Software Development
+
+                        </option>
+
+                        <option>
+
+                            Data Science
+
+                        </option>
+
+                        <option>
+
+                            Artificial Intelligence
+
+                        </option>
+
+                        <option>
+
+                            Cyber Security
+
+                        </option>
+
+                        <option>
+
+                            Cloud Computing
+
+                        </option>
+
+                        <option>
+
+                            UI / UX Design
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="field">
+
+                    <label>
+
+                        Preferred Job Type
+
+                    </label>
+
+                    <select>
+
+                        <option>
+
+                            Full-Time
+
+                        </option>
+
+                        <option selected>
+
+                            Internship
+
+                        </option>
+
+                        <option>
+
+                            Both
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="field">
+
+                    <label>
+
+                        Preferred Work Mode
+
+                    </label>
+
+                    <select>
+
+                        <option>
+
+                            On-site
+
+                        </option>
+
+                        <option selected>
+
+                            Hybrid
+
+                        </option>
+
+                        <option>
+
+                            Remote
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="field">
+
+                    <label>
+
+                        Preferred Location
+
+                    </label>
+
+                    <input type="text"
+                        placeholder="Delhi, Bengaluru, Pune, Remote...">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= SAVE BUTTON ================= -->
+
+        <div class="save-section">
+
+            <button class="save-btn">
+
+                Save Changes
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,749 @@
+/* ================= GOOGLE FONT ================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Manrope',sans-serif;
+}
+
+:root{
+
+    --primary:#1E3A8A;
+    --primary-dark:#163170;
+    --primary-light:#EEF4FF;
+
+    --bg:#F6F8FC;
+    --card:#FFFFFF;
+
+    --text:#1F2937;
+    --grey:#6B7280;
+
+    --border:#E5E7EB;
+
+    --shadow:0 8px 20px rgba(15,23,42,.05);
+
+}
+
+body{
+
+    background:var(--bg);
+    color:var(--text);
+
+}
+
+
+/* ================= LAYOUT ================= */
+
+.container{
+
+    display:flex;
+    min-height:100vh;
+
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+
+    width:245px;
+    height:100vh;
+
+    position:fixed;
+    left:0;
+    top:0;
+
+    background:#fff;
+
+    border-right:1px solid var(--border);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:20px 18px;
+
+}
+
+.logo{
+
+    margin-bottom:26px;
+
+}
+
+.logo h2{
+
+    font-size:26px;
+    font-weight:800;
+
+    color:var(--primary);
+
+}
+
+.sidebar nav{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:3px;
+
+}
+
+.sidebar nav a{
+
+    text-decoration:none;
+
+    color:var(--grey);
+
+    padding:9px 14px;
+
+    border-radius:10px;
+
+    font-size:14px;
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.sidebar nav a:hover{
+
+    background:var(--primary-light);
+
+    color:var(--primary);
+
+}
+
+.sidebar nav a.active{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+.logout{
+
+    text-decoration:none;
+
+    text-align:center;
+
+    padding:10px;
+
+    background:#F3F4F6;
+
+    border-radius:10px;
+
+    color:#444;
+
+    font-size:14px;
+    font-weight:700;
+
+}
+
+.logout:hover{
+
+    background:#E5E7EB;
+
+}
+
+
+/* ================= CONTENT ================= */
+
+.content{
+
+    flex:1;
+
+    margin-left:245px;
+
+    padding:20px;
+
+}
+
+
+/* ================= TOPBAR ================= */
+
+.topbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:16px;
+
+}
+
+.topbar h1{
+
+    font-size:27px;
+
+    margin-bottom:4px;
+
+}
+
+.topbar p{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+}
+
+.schedule-btn{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:9px 18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:13px;
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.schedule-btn:hover{
+
+    background:var(--primary-dark);
+
+}
+
+
+/* ================= TOOLBAR ================= */
+
+.toolbar{
+
+    background:#fff;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr;
+
+    gap:12px;
+
+    margin-bottom:16px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.toolbar input,
+.toolbar select{
+
+    padding:10px 12px;
+
+    border:1px solid var(--border);
+
+    border-radius:8px;
+
+    font-size:13px;
+
+    outline:none;
+
+}
+
+.toolbar input:focus,
+.toolbar select:focus{
+
+    border-color:var(--primary);
+
+}
+
+/* ================= SECTION TITLE ================= */
+
+.section-title{
+
+    font-size:16px;
+
+    font-weight:700;
+
+    margin:16px 0 10px;
+
+    color:var(--text);
+
+}
+
+
+/* ================= MEETING CARD ================= */
+
+.meeting-card{
+
+    background:#fff;
+
+    border:1px solid var(--border);
+
+    border-radius:14px;
+
+    padding:14px 16px;
+
+    margin-bottom:12px;
+
+    display:grid;
+
+    grid-template-columns:90px 1.8fr 110px 170px;
+
+    gap:16px;
+
+    align-items:center;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s;
+
+}
+
+.meeting-card:hover{
+
+    border-color:#D8E3FF;
+
+    transform:translateY(-2px);
+
+}
+
+
+/* ================= TIME ================= */
+
+.meeting-time{
+
+    text-align:center;
+
+}
+
+.meeting-time h3{
+
+    font-size:16px;
+
+    color:var(--primary);
+
+    margin-bottom:4px;
+
+}
+
+.meeting-time span{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+}
+
+
+/* ================= CONTENT ================= */
+
+.meeting-content h3{
+
+    font-size:15px;
+
+    margin-bottom:5px;
+
+}
+
+.meeting-content p{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+    line-height:1.5;
+
+    margin-bottom:3px;
+
+}
+
+
+/* ================= STATUS ================= */
+
+.meeting-status{
+
+    text-align:center;
+
+}
+
+.status{
+
+    display:inline-block;
+
+    padding:5px 10px;
+
+    border-radius:20px;
+
+    font-size:11px;
+
+    font-weight:700;
+
+}
+
+.ongoing{
+
+    background:#DBEAFE;
+
+    color:#1D4ED8;
+
+}
+
+.upcoming{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+.scheduled{
+
+    background:#EEF4FF;
+
+    color:var(--primary);
+
+}
+
+.completed{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+
+/* ================= ACTIONS ================= */
+
+.meeting-actions{
+
+    display:flex;
+
+    gap:8px;
+
+    justify-content:flex-end;
+
+}
+
+.meeting-actions button{
+
+    padding:8px 14px;
+
+    border-radius:8px;
+
+    border:1px solid var(--border);
+
+    background:#fff;
+
+    cursor:pointer;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.primary-btn{
+
+    background:var(--primary) !important;
+
+    color:#fff;
+
+    border:none !important;
+
+}
+
+.primary-btn:hover{
+
+    background:var(--primary-dark) !important;
+
+}
+
+.meeting-actions button:not(.primary-btn):hover{
+
+    background:var(--primary-light);
+
+    color:var(--primary);
+
+}
+
+
+/* ================= COMPLETED CARD ================= */
+
+.completed-card{
+
+    opacity:.92;
+
+}
+
+/* ================= SUMMARY GRID ================= */
+
+.summary-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:16px;
+
+    margin-top:18px;
+    margin-bottom:16px;
+
+}
+
+.summary-card{
+
+    background:#fff;
+
+    border:1px solid var(--border);
+
+    border-radius:14px;
+
+    padding:16px;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s;
+
+}
+
+.summary-card:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.summary-card h3{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+    font-weight:600;
+
+    margin-bottom:6px;
+
+}
+
+.summary-card h2{
+
+    font-size:24px;
+
+    color:var(--primary);
+
+    margin-bottom:4px;
+
+    font-weight:800;
+
+}
+
+.summary-card p{
+
+    font-size:12px;
+
+    color:var(--grey);
+
+}
+
+
+/* ================= PAGINATION ================= */
+
+.pagination{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-top:6px;
+
+}
+
+.page-btn{
+
+    min-width:36px;
+
+    height:36px;
+
+    border:1px solid var(--border);
+
+    background:#fff;
+
+    border-radius:8px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.page-btn:hover{
+
+    background:var(--primary-light);
+
+    color:var(--primary);
+
+}
+
+.page-btn.active{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-color:var(--primary);
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .summary-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:1000px){
+
+    .toolbar{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+    .meeting-card{
+
+        grid-template-columns:80px 1fr;
+
+        gap:14px;
+
+    }
+
+    .meeting-status{
+
+        text-align:left;
+
+    }
+
+    .meeting-actions{
+
+        justify-content:flex-start;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        width:220px;
+
+    }
+
+    .content{
+
+        margin-left:220px;
+
+    }
+
+    .topbar{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:12px;
+
+    }
+
+    .summary-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .content{
+
+        margin-left:0;
+
+        padding:16px;
+
+    }
+
+    .toolbar{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .meeting-card{
+
+        grid-template-columns:1fr;
+
+        text-align:left;
+
+    }
+
+    .meeting-time{
+
+        text-align:left;
+
+    }
+
+    .meeting-actions{
+
+        flex-direction:column;
+
+    }
+
+    .meeting-actions button{
+
+        width:100%;
+
+    }
+
+    .topbar h1{
+
+        font-size:24px;
+
+    }
+
+}

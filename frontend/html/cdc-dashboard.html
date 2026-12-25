@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDC Dashboard | AscendED</title>
+
+    <link rel="stylesheet" href="../css/cdc-dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<script src="../js/common.js"></script>
+<script src="../js/cdc-dashboard.js"></script>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+
+                    <h2>AscendED</h2>
+
+                </div>
+
+                <nav>
+
+                    <a href="cdc-dashboard.html" class="active">
+
+                        Dashboard
+
+                    </a>
+
+                    <a href="cdc-students.html">
+
+                        Students
+
+                    </a>
+
+                    <a href="cdc-mentors.html">
+
+                        Mentors
+
+                    </a>
+
+                    <a href="cdc-opportunities.html">
+
+                        Opportunities
+
+                    </a>
+
+                    <a href="cdc-messages.html">
+                        <span>Messages</span>
+                    </a>
+
+                    <a href="cdc-analytics.html">
+
+                        Analytics
+
+                    </a>
+
+                    <a href="cdc-announcements.html">
+
+                        Announcements
+
+                    </a>
+
+                    <a href="cdc-reports.html">
+
+                        Reports
+
+                    </a>
+
+                    <a href="cdc-profile.html">
+
+                        Profile
+
+                    </a>
+
+                    <a href="cdc-settings.html">
+
+                        Settings
+
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+
+                Logout
+
+            </a>
+
+        </aside>
+
+
+        <!-- ================= MAIN ================= -->
+
+        <main class="content">
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>
+
+                        CDC Dashboard
+
+                    </h1>
+
+                    <p>
+
+                        Monitor placements, mentors, students and institutional career activities.
+
+                    </p>
+
+                </div>
+
+                <button class="primary-btn">
+
+                    Create Opportunity
+
+                </button>
+
+            </header>
+
+
+            <!-- ================= QUICK STATS ================= -->
+
+            <section class="stats-grid">
+
+                <div class="stat-card">
+
+                    <h3>Total Students</h3>
+
+                    <h2 id="totalStudents">0</h2>
+
+                    <p>Registered Students</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>Faculty Mentors</h3>
+
+                    <h2 id="totalMentors">0</h2>
+
+                    <p>Active Mentors</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>Live Opportunities</h3>
+
+                    <h2 id="totalOpportunities">0</h2>
+
+                    <p>Currently Open</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>Placement Rate</h3>
+
+                    <h2 id="averageReadiness">0%</h2>
+
+                    <p>Current Session</p>
+
+                </div>
+
+            </section>
+
+            <!-- ================= DASHBOARD GRID ================= -->
+
+            <section class="dashboard-grid">
+
+                <!-- ================= RECENT OPPORTUNITIES ================= -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <h2>Recent Opportunities</h2>
+
+                        <a href="cdc-opportunities.html">View All</a>
+
+                    </div>
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Company</th>
+
+                                <th>Role</th>
+
+                                <th>Eligibility</th>
+
+                                <th>Status</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="recentOpportunityTable">
+
+                        </tbody>
+                    </table>
+
+                </div>
+
+
+                <!-- ================= QUICK ACTIONS ================= -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <h2>Quick Actions</h2>
+
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <button>Create Opportunity</button>
+
+                        <button>Assign Mentors</button>
+
+                        <button>Publish Announcement</button>
+
+                        <button>Generate Report</button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= SECOND ROW ================= -->
+
+            <section class="dashboard-grid">
+
+                <!-- ================= RECENT ACTIVITY ================= -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <h2>Recent Activity</h2>
+
+                    </div>
+
+                    <div class="activity-list">
+
+                        <div class="activity-item">
+
+                            <h4>Google Internship Opportunity Published</h4>
+
+                            <span>Today • 09:45 AM</span>
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            <h4>12 Students Assigned to New Mentors</h4>
+
+                            <span>Yesterday • 03:20 PM</span>
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            <h4>Placement Report Generated</h4>
+
+                            <span>18 Jul 2026</span>
+
+                        </div>
+
+                        <div class="activity-item">
+
+                            <h4>New Faculty Mentor Added</h4>
+
+                            <span>17 Jul 2026</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ================= PENDING APPROVALS ================= -->
+
+                <div class="dashboard-card">
+
+                    <div class="card-header">
+
+                        <h2>Pending Approvals</h2>
+
+                        <a href="#">View All</a>
+
+                    </div>
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Request</th>
+
+                                <th>Submitted By</th>
+
+                                <th>Status</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+
+                                <td>Resume Review Request</td>
+
+                                <td>Rahul Mehta</td>
+
+                                <td><span class="pending">Pending</span></td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Mentor Change Request</td>
+
+                                <td>Ananya Gupta</td>
+
+                                <td><span class="pending">Pending</span></td>
+
+                            </tr>
+
+                            <tr>
+
+                                <td>Opportunity Approval</td>
+
+                                <td>Training Cell</td>
+
+                                <td><span class="pending">Pending</span></td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= PLACEMENT OVERVIEW ================= -->
+
+            <section class="stats-grid">
+
+                <div class="stat-card">
+
+                    <h3>Applications</h3>
+
+                    <h2>2,483</h2>
+
+                    <p>This Semester</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>Interviews</h3>
+
+                    <h2>684</h2>
+
+                    <p>Scheduled</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>Offers</h3>
+
+                    <h2>431</h2>
+
+                    <p>Received</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3>Highest Package</h3>
+
+                    <h2>₹52 LPA</h2>
+
+                    <p>Current Session</p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mentor Dashboard | AscendED</title>
+
+    <link rel="stylesheet" href="../css/mentor-dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                <h2>AscendED</h2>
+            </div>
+
+            <nav>
+
+                <a href="mentor-dashboard.html" class="active">
+                    Dashboard
+                </a>
+
+                <a href="assigned-students.html">
+                    Assigned Students
+                </a>
+
+                <a href="resume-reviews.html">
+                    Resume Reviews
+                </a>
+
+                <a href="meetings.html">
+                    Meetings
+                </a>
+
+                <a href="resources.html">
+                    Resources
+                </a>
+
+                <a href="mentor-messages.html">
+                    Messages
+                </a>
+
+                <a href="mentor-profile.html">
+                    Profile
+                </a>
+
+                <a href="mentor-settings.html">
+                    Settings
+                </a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="content">
+
+
+        <!-- ================= TOPBAR ================= -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>
+                    Welcome Back, Dr. Priya Sharma
+                </h1>
+
+                <p>
+                    Here's an overview of your mentoring activities.
+                </p>
+
+            </div>
+
+            <div class="profile">
+
+                <button class="notify">
+
+                    <img src="https://img.icons8.com/fluency-systems-filled/48/appointment-reminders.png"
+                        alt="Notification">
+
+                </button>
+
+                <div class="avatar">
+
+                    <img src="../images/mentor.svg"
+                        alt="Mentor">
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= MENTOR OVERVIEW ================= -->
+
+        <section class="mentor-overview card">
+
+            <div class="mentor-info">
+
+                <img src="../images/mentor.svg"
+                    alt="Mentor">
+
+                <div>
+
+                    <h2>
+                        Dr. Priya Sharma
+                    </h2>
+
+                    <p>
+                        Faculty Mentor • Computer Science
+                    </p>
+
+                    <span>
+                        Mentor ID : MTR001
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="mentor-status">
+
+                <h3>
+                    Overall Mentoring Status
+                </h3>
+
+                <p>
+                    4 Students Assigned
+                </p>
+
+                <span class="active-badge">
+                    Active Mentor
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= DASHBOARD STATS ================= -->
+
+        <section class="stats-grid">
+
+
+            <div class="stat-card">
+
+                <div class="icon"></div>
+
+                <div>
+
+                    <h2>
+                        4
+                    </h2>
+
+                    <p>
+                        Assigned Students
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="stat-card">
+
+                <div class="icon"></div>
+
+                <div>
+
+                    <h2>
+                        3
+                    </h2>
+
+                    <p>
+                        Pending Resume Reviews
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="stat-card">
+
+                <div class="icon"></div>
+
+                <div>
+
+                    <h2>
+                        2
+                    </h2>
+
+                    <p>
+                        Meetings Today
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="stat-card">
+
+                <div class="icon"></div>
+
+                <div>
+
+                    <h2>
+                        82%
+                    </h2>
+
+                    <p>
+                        Average Readiness Score
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= TWO COLUMN GRID ================= -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- ================= ASSIGNED STUDENTS ================= -->
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <h2>
+                        Assigned Students
+                    </h2>
+
+                    <a href="assigned-students.html">
+                        View All
+                    </a>
+
+                </div>
+
+
+                <div class="student-list">
+
+
+                    <div class="student-item">
+
+                        <div>
+                            <h4>Ananya Mehta</h4>
+                            <p>STU02CSE003</p>
+                        </div>
+
+                        <div>
+                            <span>82%</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="student-item">
+
+                        <div>
+                            <h4>Riya Sharma</h4>
+                            <p>STU02CSE004</p>
+                        </div>
+
+                        <div>
+                            <span>76%</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="student-item">
+
+                        <div>
+                            <h4>Rahul Mehta</h4>
+                            <p>STU02CSE007</p>
+                        </div>
+
+                        <div>
+                            <span>88%</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="student-item">
+
+                        <div>
+                            <h4>Priyanshi Jain</h4>
+                            <p>STU02CSE008</p>
+                        </div>
+
+                        <div>
+                            <span>82%</span>
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= RESUME REVIEW QUEUE ================= -->
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <h2>
+                        Resume Review Queue
+                    </h2>
+
+                    <a href="resume-reviews.html">
+                        Open Queue
+                    </a>
+
+                </div>
+
+
+                <div class="review-list">
+
+
+                    <div class="review-item">
+
+                        <div>
+
+                            <h4>
+                                Rahul Mehta
+                            </h4>
+
+                            <p>
+                                Submitted 2 days ago
+                            </p>
+
+                        </div>
+
+                        <span class="pending">
+                            Pending
+                        </span>
+
+                    </div>
+
+
+                    <div class="review-item">
+
+                        <div>
+
+                            <h4>
+                                Priyanshi Jain
+                            </h4>
+
+                            <p>
+                                Submitted Today
+                            </p>
+
+                        </div>
+
+                        <span class="pending">
+                            Pending
+                        </span>
+
+                    </div>
+
+
+                    <div class="review-item">
+
+                        <div>
+
+                            <h4>
+                                Ananya Mehta
+                            </h4>
+
+                            <p>
+                                Awaiting Feedback
+                            </p>
+
+                        </div>
+
+                        <span class="progress">
+                            In Review
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= SECOND GRID ================= -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- ================= UPCOMING MEETINGS ================= -->
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <h2>
+                        Upcoming Meetings
+                    </h2>
+
+                    <a href="meetings.html">
+                        View Calendar
+                    </a>
+
+                </div>
+
+
+                <div class="meeting-list">
+
+
+                    <div class="meeting">
+
+                        <div class="meeting-time">
+
+                            <h3>
+                                10:00 AM
+                            </h3>
+
+                            <span>
+                                Today
+                            </span>
+
+                        </div>
+
+                        <div class="meeting-info">
+
+                            <h4>
+                                Resume Review Session
+                            </h4>
+
+                            <p>
+                                Rahul Mehta • Internship Preparation
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="meeting">
+
+                        <div class="meeting-time">
+
+                            <h3>
+                                02:30 PM
+                            </h3>
+
+                            <span>
+                                Today
+                            </span>
+
+                        </div>
+
+                        <div class="meeting-info">
+
+                            <h4>
+                                Career Guidance
+                            </h4>
+
+                            <p>
+                                Ananya Mehta • Career Planning
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="meeting">
+
+                        <div class="meeting-time">
+
+                            <h3>
+                                11:00 AM
+                            </h3>
+
+                            <span>
+                                Tomorrow
+                            </span>
+
+                        </div>
+
+                        <div class="meeting-info">
+
+                            <h4>
+                                Mock Interview
+                            </h4>
+
+                            <p>
+                                Riya Sharma • Software Engineering Preparation
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= STUDENT PROGRESS ================= -->
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <h2>
+                        Student Progress
+                    </h2>
+
+                    <a href="assigned-students.html">
+                        View Reports
+                    </a>
+
+                </div>
+
+
+                <div class="progress-list">
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-head">
+
+                            <h4>
+                                Resume Completion
+                            </h4>
+
+                            <span>
+                                91%
+                            </span>
+
+                        </div>
+
+                        <div class="progress-bar">
+
+                            <div class="fill fill-91"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-head">
+
+                            <h4>
+                                Roadmap Completion
+                            </h4>
+
+                            <span>
+                                74%
+                            </span>
+
+                        </div>
+
+                        <div class="progress-bar">
+
+                            <div class="fill fill-74"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-head">
+
+                            <h4>
+                                Average Attendance
+                            </h4>
+
+                            <span>
+                                96%
+                            </span>
+
+                        </div>
+
+                        <div class="progress-bar">
+
+                            <div class="fill fill-96"></div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-item">
+
+                        <div class="progress-head">
+
+                            <h4>
+                                Task Completion
+                            </h4>
+
+                            <span>
+                                82%
+                            </span>
+
+                        </div>
+
+                        <div class="progress-bar">
+
+                            <div class="fill fill-82"></div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= THIRD GRID ================= -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- ================= RECENT ACTIVITY ================= -->
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <h2>
+                        Recent Activity
+                    </h2>
+
+                </div>
+
+
+                <div class="activity-list">
+
+
+                    <div class="activity">
+
+                        <div class="activity-icon"></div>
+
+                        <div>
+
+                            <h4>
+                                Resume Reviewed
+                            </h4>
+
+                            <p>
+                                Feedback shared with Rahul Mehta.
+                            </p>
+
+                            <span>
+                                15 minutes ago
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity">
+
+                        <div class="activity-icon"></div>
+
+                        <div>
+
+                            <h4>
+                                New Message
+                            </h4>
+
+                            <p>
+                                Ananya Mehta asked for interview guidance.
+                            </p>
+
+                            <span>
+                                1 hour ago
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity">
+
+                        <div class="activity-icon"></div>
+
+                        <div>
+
+                            <h4>
+                                Meeting Scheduled
+                            </h4>
+
+                            <p>
+                                Mock Interview with Riya Sharma confirmed.
+                            </p>
+
+                            <span>
+                                Today
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= QUICK ACTIONS ================= -->
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <h2>
+                        Quick Actions
+                    </h2>
+
+                </div>
+
+
+                <div class="quick-actions">
+
+
+                    <a href="resume-reviews.html"
+                        class="action-card">
+
+                        <h3>
+                            Resume Reviews
+                        </h3>
+
+                        <p>
+                            Review pending resumes and provide feedback.
+                        </p>
+
+                    </a>
+
+
+                    <a href="meetings.html"
+                        class="action-card">
+
+                        <h3>
+                            Schedule Meeting
+                        </h3>
+
+                        <p>
+                            Book mentoring sessions with students.
+                        </p>
+
+                    </a>
+
+
+                    <a href="resources.html"
+                        class="action-card">
+
+                        <h3>
+                            Share Resources
+                        </h3>
+
+                        <p>
+                            Upload learning materials and interview resources.
+                        </p>
+
+                    </a>
+
+
+                    <a href="mentor-messages.html"
+                        class="action-card">
+
+                        <h3>
+                            Open Messages
+                        </h3>
+
+                        <p>
+                            Respond to student queries and discussions.
+                        </p>
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Only common JS for now -->
+<script src="../js/common.js"></script>
+
+</body>
+
+</html>

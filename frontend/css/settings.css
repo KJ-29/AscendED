@@ -1,0 +1,801 @@
+/* ================= GOOGLE FONT ================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+/* ================= RESET ================= */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Manrope',sans-serif;
+
+}
+
+/* ================= VARIABLES ================= */
+
+:root{
+
+    --primary:#1E3A8A;
+    --primary-dark:#163170;
+    --primary-light:#EEF4FF;
+
+    --bg:#F6F8FC;
+    --card:#FFFFFF;
+
+    --text:#1F2937;
+    --grey:#6B7280;
+
+    --border:#E5E7EB;
+
+    --shadow:0 8px 22px rgba(15,23,42,.05);
+
+}
+
+/* ================= BODY ================= */
+
+body{
+
+    background:var(--bg);
+    color:var(--text);
+
+}
+
+/* ================= LAYOUT ================= */
+
+.container{
+
+    display:flex;
+    min-height:100vh;
+
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar{
+
+    width:245px;
+    height:100vh;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    background:#fff;
+
+    border-right:1px solid var(--border);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    padding:20px 18px;
+
+}
+
+.logo{
+
+    margin-bottom:28px;
+
+}
+
+.logo h2{
+
+    font-size:26px;
+    font-weight:800;
+    color:var(--primary);
+
+}
+
+.sidebar nav{
+
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+
+}
+
+.sidebar nav a{
+
+    text-decoration:none;
+
+    color:var(--grey);
+
+    padding:10px 14px;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.sidebar nav a:hover{
+
+    background:var(--primary-light);
+    color:var(--primary);
+
+}
+
+.sidebar nav a.active{
+
+    background:var(--primary);
+    color:#fff;
+
+}
+
+.logout{
+
+    text-decoration:none;
+
+    text-align:center;
+
+    background:#F3F4F6;
+
+    color:#374151;
+
+    padding:10px;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ================= CONTENT ================= */
+
+.content{
+
+    flex:1;
+
+    margin-left:245px;
+
+    padding:22px;
+
+}
+
+/* ================= TOPBAR ================= */
+
+.topbar{
+
+    margin-bottom:28px;
+
+}
+
+.topbar h1{
+
+    font-size:30px;
+
+    font-weight:800;
+
+    margin-bottom:6px;
+
+}
+
+.topbar p{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+    line-height:1.6;
+
+}
+
+/* ================= COMMON CARD ================= */
+
+.card{
+
+    background:#fff;
+
+    border:1px solid var(--border);
+
+    border-radius:14px;
+
+    padding:24px;
+
+    margin-bottom:22px;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-2px);
+
+    border-color:#DCE7FF;
+
+}
+
+.card h2{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    margin-bottom:22px;
+
+}
+
+/* ================= SETTINGS GRID ================= */
+
+.settings-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+/* ================= FORM FIELD ================= */
+
+.settings-grid div{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+.settings-grid label{
+
+    font-size:12px;
+
+    font-weight:700;
+
+    color:#4B5563;
+
+}
+
+.settings-grid input{
+
+    width:100%;
+
+    padding:12px 16px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:13px;
+
+    transition:.25s;
+
+}
+
+.settings-grid input:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(30,58,138,.08);
+
+}
+
+.settings-grid input[readonly]{
+
+    background:#F8FAFC;
+
+    cursor:not-allowed;
+
+}
+
+/* ================= TOGGLE SECTION ================= */
+
+.toggle{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:18px 0;
+
+    border-bottom:1px solid #EEF2F7;
+
+}
+
+.toggle:last-child{
+
+    border-bottom:none;
+
+}
+
+.toggle h4{
+
+    font-size:15px;
+
+    font-weight:700;
+
+    margin-bottom:6px;
+
+}
+
+.toggle p{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+    line-height:1.7;
+
+    max-width:650px;
+
+}
+
+
+/* ================= CUSTOM SWITCH ================= */
+
+.toggle input[type="checkbox"]{
+
+    appearance:none;
+
+    width:52px;
+
+    height:28px;
+
+    background:#D1D5DB;
+
+    border-radius:50px;
+
+    position:relative;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.toggle input[type="checkbox"]::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:22px;
+
+    height:22px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    top:3px;
+
+    left:3px;
+
+    transition:.3s;
+
+    box-shadow:0 2px 6px rgba(0,0,0,.15);
+
+}
+
+.toggle input[type="checkbox"]:checked{
+
+    background:var(--primary);
+
+}
+
+.toggle input[type="checkbox"]:checked::before{
+
+    transform:translateX(24px);
+
+}
+
+
+/* ================= PRIMARY BUTTON ================= */
+
+.primary-btn{
+
+    margin-top:22px;
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:12px 26px;
+
+    border-radius:10px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.primary-btn:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-2px);
+
+}
+
+
+/* ================= SUPPORT ================= */
+
+.support-item{
+
+    padding:16px 0;
+
+    border-bottom:1px solid #EEF2F7;
+
+}
+
+.support-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.support-item h4{
+
+    font-size:15px;
+
+    font-weight:700;
+
+    margin-bottom:6px;
+
+}
+
+.support-item p{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+}
+
+.support-item a{
+
+    text-decoration:none;
+
+    color:var(--primary);
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.support-item a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+/* ================= ABOUT ================= */
+
+.card p{
+
+    font-size:13px;
+
+    color:var(--grey);
+
+    line-height:1.9;
+
+    margin-bottom:14px;
+
+}
+
+.card strong{
+
+    color:var(--text);
+
+}
+
+
+/* ================= DANGER ZONE ================= */
+
+.danger{
+
+    border-left:5px solid #DC2626;
+
+}
+
+.danger p{
+
+    margin-bottom:20px;
+
+}
+
+.danger-buttons{
+
+    display:flex;
+
+    gap:14px;
+
+}
+
+.save-btn{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:12px 24px;
+
+    border-radius:10px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.save-btn:hover{
+
+    background:var(--primary-dark);
+
+}
+
+.logout-btn{
+
+    border:none;
+
+    background:#DC2626;
+
+    color:#fff;
+
+    padding:12px 24px;
+
+    border-radius:10px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.logout-btn:hover{
+
+    background:#B91C1C;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .settings-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .toggle{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:14px;
+
+    }
+
+    .toggle input[type="checkbox"]{
+
+        align-self:flex-end;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        width:220px;
+
+    }
+
+    .content{
+
+        margin-left:220px;
+
+    }
+
+    .danger-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .primary-btn,
+    .save-btn,
+    .logout-btn{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .content{
+
+        margin-left:0;
+
+        padding:16px;
+
+    }
+
+    .card{
+
+        padding:18px;
+
+    }
+
+    .topbar h1{
+
+        font-size:26px;
+
+    }
+
+    .settings-grid{
+
+        gap:16px;
+
+    }
+
+}
+
+
+/* ================= INPUT PLACEHOLDER ================= */
+
+.settings-grid input::placeholder{
+
+    color:#9CA3AF;
+
+    font-size:12px;
+
+}
+
+
+/* ================= INPUT HOVER ================= */
+
+.settings-grid input:hover{
+
+    border-color:#CBD5E1;
+
+}
+
+
+/* ================= CARD HOVER ================= */
+
+.card{
+
+    transition:.25s;
+
+}
+
+.card:hover{
+
+    box-shadow:0 14px 30px rgba(15,23,42,.08);
+
+}
+
+
+/* ================= BUTTON HOVER ================= */
+
+.primary-btn,
+.save-btn,
+.logout-btn{
+
+    transition:.25s;
+
+}
+
+.primary-btn:hover,
+.save-btn:hover,
+.logout-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.primary-btn:active,
+.save-btn:active,
+.logout-btn:active{
+
+    transform:translateY(0);
+
+}
+
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+
+    width:7px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#F1F5F9;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#CBD5E1;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#94A3B8;
+
+}
+
+
+/* ================= FOCUS ACCESSIBILITY ================= */
+
+button:focus,
+input:focus{
+
+    outline:none;
+
+}
+
+
+/* ================= SMOOTH TRANSITIONS ================= */
+
+input,
+button,
+.toggle input{
+
+    transition:.25s ease;
+
+}

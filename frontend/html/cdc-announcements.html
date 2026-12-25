@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDC Announcements | AscendED</title>
+
+    <link rel="stylesheet" href="../css/cdc-announcements.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                <h2>AscendED</h2>
+            </div>
+
+            <nav>
+
+                <a href="cdc-dashboard.html">Dashboard</a>
+
+                <a href="cdc-students.html">Students</a>
+
+                <a href="cdc-mentors.html">Mentors</a>
+
+                <a href="cdc-opportunities.html">Opportunities</a>
+
+                <a href="cdc-messages.html">Messages</a>
+
+                <a href="cdc-analytics.html">Analytics</a>
+
+                <a href="cdc-announcements.html" class="active">
+                    Announcements
+                </a>
+
+                <a href="cdc-reports.html">Reports</a>
+
+                <a href="cdc-profile.html">Profile</a>
+
+                <a href="cdc-settings.html">Settings</a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- ================= CONTENT ================= -->
+
+    <main class="content">
+
+
+        <!-- ================= TOPBAR ================= -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Announcements</h1>
+
+                <p>
+                    Publish notices, placement updates and important career announcements.
+                </p>
+
+            </div>
+
+            <button
+                class="primary-btn"
+                id="newAnnouncementBtn"
+                type="button">
+
+                New Announcement
+
+            </button>
+
+        </header>
+
+
+        <!-- ================= FILTER ================= -->
+
+        <section class="toolbar">
+
+            <input
+                type="text"
+                id="searchAnnouncement"
+                placeholder="Search announcements...">
+
+            <select id="categoryFilter">
+
+                <option value="All">
+                    All Categories
+                </option>
+
+                <option value="Placement">
+                    Placement
+                </option>
+
+                <option value="Internship">
+                    Internship
+                </option>
+
+                <option value="Training">
+                    Training
+                </option>
+
+                <option value="General">
+                    General
+                </option>
+
+            </select>
+
+
+            <select id="statusFilter">
+
+                <option value="All">
+                    All Status
+                </option>
+
+                <option value="Published">
+                    Published
+                </option>
+
+                <option value="Scheduled">
+                    Scheduled
+                </option>
+
+                <option value="Draft">
+                    Draft
+                </option>
+
+            </select>
+
+        </section>
+
+
+        <!-- ================= ANNOUNCEMENTS TABLE ================= -->
+
+        <section class="table-card">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Title</th>
+
+                        <th>Department</th>
+
+                        <th>Year</th>
+
+                        <th>Date</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="announcementTableBody">
+
+                    <tr>
+
+                        <td colspan="6">
+                            Loading announcements...
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- ================= SUMMARY ================= -->
+
+        <section class="summary-grid">
+
+            <div class="summary-card">
+
+                <h3>Total Announcements</h3>
+
+                <h2 id="totalAnnouncements">
+                    0
+                </h2>
+
+                <p>
+                    Published on platform
+                </p>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h3>Published</h3>
+
+                <h2 id="publishedAnnouncements">
+                    0
+                </h2>
+
+                <p>
+                    Visible to students
+                </p>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h3>Eligible Notifications</h3>
+
+                <h2 id="eligibleAnnouncements">
+                    0
+                </h2>
+
+                <p>
+                    Eligibility based
+                </p>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <h3>Departments</h3>
+
+                <h2 id="announcementDepartments">
+                    0
+                </h2>
+
+                <p>
+                    Covered by announcements
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= RECENT ACTIVITY ================= -->
+
+        <section class="table-card">
+
+            <div class="section-header">
+
+                <h2>
+                    Recent Activity
+                </h2>
+
+            </div>
+
+            <div
+                class="activity-list"
+                id="announcementActivity">
+
+                <p>
+                    Loading activity...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PAGINATION ================= -->
+
+        <div
+            class="pagination"
+            id="announcementPagination">
+        </div>
+
+
+        <!-- ================= CREATE MODAL ================= -->
+
+        <div
+            id="announcementModal"
+            class="modal">
+
+            <div class="modal-content">
+
+                <h2>
+                    Create Announcement
+                </h2>
+
+
+                <input
+                    type="text"
+                    id="announcementTitle"
+                    placeholder="Announcement Title">
+
+
+                <textarea
+                    id="announcementDescription"
+                    placeholder="Description"></textarea>
+
+
+                <h3>
+                    Eligibility Criteria
+                </h3>
+
+
+                <select id="announcementDepartment">
+
+                    <option value="All">
+                        All Departments
+                    </option>
+
+                    <option value="Computer Science">
+                        Computer Science
+                    </option>
+
+                    <option value="Information Technology">
+                        Information Technology
+                    </option>
+
+                    <option value="Electronics">
+                        Electronics
+                    </option>
+
+                    <option value="Mechanical">
+                        Mechanical
+                    </option>
+
+                </select>
+
+
+                <select id="announcementYear">
+
+                    <option value="All">
+                        All Years
+                    </option>
+
+                    <option value="1">
+                        1st Year
+                    </option>
+
+                    <option value="2">
+                        2nd Year
+                    </option>
+
+                    <option value="3">
+                        3rd Year
+                    </option>
+
+                    <option value="4">
+                        4th Year
+                    </option>
+
+                </select>
+
+
+                <input
+                    type="number"
+                    id="announcementCgpa"
+                    placeholder="Minimum CGPA"
+                    min="0"
+                    max="10"
+                    step="0.1">
+
+
+                <label class="eligibility-check">
+
+                    <input
+                        type="checkbox"
+                        id="notifyEligibleOnly"
+                        checked>
+
+                    Notify eligible students only
+
+                </label>
+
+
+                <div class="modal-buttons">
+
+                    <button
+                        id="cancelAnnouncement"
+                        type="button">
+
+                        Cancel
+
+                    </button>
+
+
+                    <button
+                        id="publishAnnouncement"
+                        type="button">
+
+                        Publish
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+</main>
+</div>
+
+<script>
+    console.log("HTML SCRIPT TEST");
+</script>
+
+<script src="../js/cdc-announcements.js"></script>
+
+</body>
+</html>

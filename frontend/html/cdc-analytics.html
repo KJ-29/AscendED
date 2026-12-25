@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CDC Analytics | AscendED</title>
+
+    <link rel="stylesheet" href="../css/cdc-analytics.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo">
+                    <h2>AscendED</h2>
+                </div>
+
+                <nav>
+
+                    <a href="cdc-dashboard.html">
+                        Dashboard
+                    </a>
+
+                    <a href="cdc-students.html">
+                        Students
+                    </a>
+
+                    <a href="cdc-mentors.html">
+                        Mentors
+                    </a>
+
+                    <a href="cdc-opportunities.html">
+                        Opportunities
+                    </a>
+
+                    <a href="cdc-messages.html">
+                        Messages
+                    </a>
+
+                    <a href="cdc-analytics.html" class="active">
+                        Analytics
+                    </a>
+
+                    <a href="cdc-announcements.html">
+                        Announcements
+                    </a>
+
+                    <a href="cdc-reports.html">
+                        Reports
+                    </a>
+
+                    <a href="cdc-profile.html">
+                        Profile
+                    </a>
+
+                    <a href="cdc-settings.html">
+                        Settings
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <a href="index.html" class="logout">
+                Logout
+            </a>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="content">
+
+
+            <!-- ================= TOPBAR ================= -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>
+                        Analytics Dashboard
+                    </h1>
+
+                    <p>
+                        Institutional insights, placement trends and student performance analytics.
+                    </p>
+
+                </div>
+
+                <button class="primary-btn" id="exportReport">
+                    Export Report
+                </button>
+
+            </header>
+
+
+            <!-- ================= KPI CARDS ================= -->
+
+            <section class="stats-grid">
+
+                <div class="stat-card">
+
+                    <h3>
+                        Placement Rate
+                    </h3>
+
+                    <h2 id="placementRate">
+                        Loading...
+                    </h2>
+
+                    <p>
+                        Current Data
+                    </p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <h3>
+                        Average Package
+                    </h3>
+
+                    <h2 id="averagePackage">
+                        Loading...
+                    </h2>
+
+                    <p>
+                        Current Placement Data
+                    </p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <h3>
+                        Highest Package
+                    </h3>
+
+                    <h2 id="highestPackage">
+                        Loading...
+                    </h2>
+
+                    <p>
+                        Highest Recorded Package
+                    </p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <h3>
+                        Companies Visited
+                    </h3>
+
+                    <h2 id="companiesVisited">
+                        Loading...
+                    </h2>
+
+                    <p>
+                        Based on Placement Data
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= ANALYTICS GRID ================= -->
+
+            <section class="analytics-grid">
+
+
+                <!-- ================= PLACEMENT TREND ================= -->
+
+                <div class="analytics-card">
+
+                    <div class="card-header">
+
+                        <h2>
+                            Placement Trend
+                        </h2>
+
+                        <select id="placementTrendFilter">
+
+                            <option value="6">
+                                Last 6 Months
+                            </option>
+
+                            <option value="12">
+                                Last Year
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="chart-placeholder" id="placementTrend">
+
+                        <p>
+                            Loading placement trend...
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= DEPARTMENT PERFORMANCE ================= -->
+
+                <div class="analytics-card">
+
+                    <div class="card-header">
+
+                        <h2>
+                            Department Performance
+                        </h2>
+
+                    </div>
+
+
+                    <div
+                        class="chart-placeholder"
+                        id="departmentPerformance">
+
+                        <p>
+                            Loading department data...
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= SECOND ROW ================= -->
+
+            <section class="analytics-grid">
+
+
+                <!-- ================= RESUME ANALYTICS ================= -->
+
+                <div class="analytics-card">
+
+                    <div class="card-header">
+
+                        <h2>
+                            Resume Completion
+                        </h2>
+
+                    </div>
+
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Department
+                                </th>
+
+                                <th>
+                                    Completed
+                                </th>
+
+                                <th>
+                                    Pending
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="resumeCompletionBody">
+
+                            <tr>
+
+                                <td colspan="3">
+                                    Loading...
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- ================= MENTOR WORKLOAD ================= -->
+
+                <div class="analytics-card">
+
+                    <div class="card-header">
+
+                        <h2>
+                            Mentor Workload
+                        </h2>
+
+                    </div>
+
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Mentor
+                                </th>
+
+                                <th>
+                                    Students
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="mentorWorkloadBody">
+
+                            <tr>
+
+                                <td colspan="2">
+                                    Loading...
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= THIRD ROW ================= -->
+
+            <section class="analytics-grid">
+
+
+                <!-- ================= TOP RECRUITING COMPANIES ================= -->
+
+                <div class="analytics-card">
+
+                    <div class="card-header">
+
+                        <h2>
+                            Top Recruiting Companies
+                        </h2>
+
+                    </div>
+
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Company
+                                </th>
+
+                                <th>
+                                    Applications
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="topCompaniesBody">
+
+                            <tr>
+
+                                <td colspan="2">
+                                    Loading...
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- ================= RECENT INSIGHTS ================= -->
+
+                <div class="analytics-card">
+
+                    <div class="card-header">
+
+                        <h2>
+                            Recent Insights
+                        </h2>
+
+                    </div>
+
+
+                    <div id="recentInsights">
+
+                        <p>
+                            Loading insights...
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= SUMMARY ================= -->
+
+            <section class="summary-grid">
+
+
+                <div class="summary-card">
+
+                    <h3>
+                        Total Students
+                    </h3>
+
+                    <h2 id="totalStudents">
+                        0
+                    </h2>
+
+                    <p>
+                        Across All Departments
+                    </p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>
+                        Total Mentors
+                    </h3>
+
+                    <h2 id="totalMentors">
+                        0
+                    </h2>
+
+                    <p>
+                        Registered Mentors
+                    </p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>
+                        Total Opportunities
+                    </h3>
+
+                    <h2 id="totalOpportunities">
+                        0
+                    </h2>
+
+                    <p>
+                        Available Opportunities
+                    </p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>
+                        Average Readiness
+                    </h3>
+
+                    <h2 id="averageReadiness">
+                        0%
+                    </h2>
+
+                    <p>
+                        Overall Institution
+                    </p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>
+                        Assigned Students
+                    </h3>
+
+                    <h2 id="assignedStudents">
+                        0
+                    </h2>
+
+                    <p>
+                        Mentor Allocated
+                    </p>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <h3>
+                        Unassigned Students
+                    </h3>
+
+                    <h2 id="unassignedStudents">
+                        0
+                    </h2>
+
+                    <p>
+                        Pending Allocation
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= REPORT SECTION ================= -->
+
+            <section class="analytics-card">
+
+                <div class="card-header">
+
+                    <h2>
+                        Analytics Reports
+                    </h2>
+
+                    <button
+                        class="primary-btn"
+                        id="downloadReport">
+
+                        Download Report
+
+                    </button>
+
+                </div>
+
+
+                <p class="report-text">
+
+                    Generate institutional analytics reports including
+                    placement trends, department-wise performance,
+                    mentor workload, student readiness,
+                    company participation and historical placement statistics.
+
+                </p>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="../js/common.js"></script>
+
+    <script src="../js/cdc-analytics.js"></script>
+
+</body>
+
+</html>

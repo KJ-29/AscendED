@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | AscendED</title>
+
+    <link rel="stylesheet" href="../css/student-dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                <h2>AscendED</h2>
+            </div>
+
+            <nav>
+
+                <a href="student-dashboard.html" class="active">
+                    Dashboard
+                </a>
+
+                <a href="profile.html">
+                    My Profile
+                </a>
+
+                <a href="mentor.html">
+                    My Mentor
+                </a>
+
+                <a href="opportunities.html">
+                    Opportunities
+                </a>
+
+                <a href="student-applied.html">
+                    Applied Opportunities
+                </a>
+
+                <a href="messages.html">
+                    Messages
+                </a>
+
+                <a href="settings.html">
+                    Settings
+                </a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+            Logout
+        </a>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="content">
+
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1 class="welcome-name">
+                    Welcome Back, <span id="studentName"></span>
+                </h1>
+
+                <p>
+                    Stay on track with your career development and placement journey.
+                </p>
+
+            </div>
+
+
+            <div class="profile">
+
+                <button class="notify" id="notificationBtn">
+                    <img src="../images/bell.svg" alt="Notifications">
+                </button>
+
+                <div class="avatar">
+                    <img src="../images/iconn.svg" alt="Student">
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= FIRST ROW ================= -->
+
+        <section class="cards">
+
+            <!-- Career Readiness -->
+
+            <div class="card readiness">
+
+                <h3>Career Readiness</h3>
+
+                <div class="score">
+
+                    <span class="readiness-score" id="careerScore">
+                        0%
+                    </span>
+
+                </div>
+
+                <h4 class="readiness-level">
+                    Loading...
+                </h4>
+
+                <p>
+                    Your readiness score is calculated using your profile completeness,
+                    resume quality, mentor feedback, skills, certifications, projects
+                    and academic performance.
+                </p>
+
+                <button class="view-breakdown-btn">
+                    View Score Breakdown
+                </button>
+
+            </div>
+
+
+            <!-- Assigned Mentor -->
+
+            <div class="card mentor">
+
+                <img src="../images/mentor.svg" alt="Mentor">
+
+                <div class="mentor-info">
+
+                    <h3>
+                        Assigned Mentor
+                    </h3>
+
+                    <h2>
+                        Dr. Priya Sharma
+                    </h2>
+
+                    <p>
+                        Associate Professor
+                        <br>
+                        <span id="studentDepartment"></span>
+                    </p>
+
+                    <span>
+                        Next Session • 22 August 2026 • 4:00 PM
+                    </span>
+
+                    <br>
+
+                    <a href="mentor.html" class="join">
+                        View Mentor Profile
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SECOND ROW ================= -->
+
+        <section class="grid">
+
+            <!-- Upcoming Session -->
+
+            <div class="card session">
+
+                <h3>
+                    Upcoming Session
+                </h3>
+
+                <h2>
+                    Resume Review Meeting
+                </h2>
+
+                <p>
+                    Dr. Priya Sharma
+                </p>
+
+                <span>
+                    22 August 2026 • 4:00 PM
+                </span>
+
+                <a href="mentor.html" class="join">
+                    View Session Details
+                </a>
+
+            </div>
+
+
+            <!-- Resume Review -->
+
+            <div class="card resume-review-card">
+
+                <div class="title">
+
+                    <h3>
+                        Resume Review
+                    </h3>
+
+                </div>
+
+                <p id="resumeReviewStatus">
+                    Check your resume review status and request mentor feedback.
+                </p>
+
+                <div id="resumeReviewFeedback"></div>
+
+                <button
+                    id="requestResumeReviewBtn"
+                    class="join">
+                    Request Resume Review
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CDC ANNOUNCEMENTS ================= -->
+
+        <section class="card announcements">
+
+            <div class="title">
+
+                <h3>
+                    CDC Announcements
+                </h3>
+
+            </div>
+
+
+            <ul>
+
+                <li>
+
+                    <h4>
+                        Resume Review Drive
+                    </h4>
+
+                    <p>
+                        Starts on 25 August 2026 for all second-year students.
+                    </p>
+
+                </li>
+
+
+                <li>
+
+                    <h4>
+                        Infosys Campus Recruitment
+                    </h4>
+
+                    <p>
+                        Registrations are now open. Apply before 30 August 2026.
+                    </p>
+
+                </li>
+
+
+                <li>
+
+                    <h4>
+                        Aptitude Preparation Workshop
+                    </h4>
+
+                    <p>
+                        Join the workshop on 28 August 2026 to strengthen
+                        aptitude and logical reasoning skills.
+                    </p>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ================= FOURTH ROW ================= -->
+
+        <section class="grid">
+
+
+            <!-- Recent Activity -->
+
+            <div class="card activity">
+
+                <div class="title">
+
+                    <h3>
+                        Recent Activity
+                    </h3>
+
+                </div>
+
+
+                <div class="activity-list">
+
+                    <div class="activity-item">
+
+                        <h4>
+                            Resume Submitted
+                        </h4>
+
+                        <p>
+                            You submitted an updated resume for mentor review.
+                        </p>
+
+                        <span>
+                            2 Days Ago
+                        </span>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <h4>
+                            Resume Review Requested
+                        </h4>
+
+                        <p>
+                            Your resume has been submitted for mentor feedback.
+                        </p>
+
+                        <span>
+                            5 Days Ago
+                        </span>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <h4>
+                            Opportunity Saved
+                        </h4>
+
+                        <p>
+                            An opportunity has been added to your saved opportunities.
+                        </p>
+
+                        <span>
+                            1 Week Ago
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Quick Overview -->
+
+            <div class="card stats">
+
+                <h3>
+                    Quick Overview
+                </h3>
+
+
+                <div class="stat">
+
+                    <span>
+                        Upcoming Sessions
+                    </span>
+
+                    <strong>
+                        1
+                    </strong>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <span>
+                        Saved Opportunities
+                    </span>
+
+                    <strong id="savedCount">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <span>
+                        Applications Submitted
+                    </span>
+
+                    <strong id="applicationCount">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <span>
+                        Resume Status
+                    </span>
+
+                    <strong>
+                        Under Review
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="../js/common.js"></script>
+<script src="../js/career-score.js"></script>
+<script src="../js/dashboard.js"></script>
+<script src="../js/resume-review-student.js"></script>
+
+</body>
+
+</html>

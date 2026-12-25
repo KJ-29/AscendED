@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Opportunity | AscendED</title>
+
+<link rel="stylesheet" href="../css/create-opportunity.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div>
+
+            <div class="logo">
+                <h2>AscendED</h2>
+            </div>
+
+            <nav>
+
+                <a href="cdc-dashboard.html">Dashboard</a>
+
+                <a href="cdc-students.html">Students</a>
+
+                <a href="cdc-mentors.html">Mentors</a>
+
+                <a href="cdc-opportunities.html" class="active">Opportunities</a>
+
+                <a href="cdc-messages.html">Messages</a>
+
+                <a href="cdc-analytics.html">Analytics</a>
+
+                <a href="cdc-announcements.html">Announcements</a>
+
+                <a href="cdc-reports.html">Reports</a>
+
+                <a href="cdc-profile.html">Profile</a>
+
+                <a href="cdc-settings.html">Settings</a>
+
+            </nav>
+
+        </div>
+
+        <a href="index.html" class="logout">
+            Logout
+        </a>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="content">
+
+        <div class="header">
+
+            <div>
+
+                <h1>Create Opportunity</h1>
+
+                <p>Create internship, placement and training opportunities.</p>
+
+            </div>
+
+        </div>
+
+        <form id="opportunityForm">
+
+            <div class="card">
+
+                <h2>Basic Information</h2>
+
+                <div class="grid">
+
+                    <div class="field">
+
+                        <label>Company Name *</label>
+
+                        <input
+                        type="text"
+                        id="companyName"
+                        required>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Job Role *</label>
+
+                        <input
+                        type="text"
+                        id="jobRole"
+                        required>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Opportunity Type *</label>
+
+                        <select id="opportunityType" required>
+
+                            <option value="">
+                                Select
+                            </option>
+
+                            <option>
+                                Internship
+                            </option>
+
+                            <option>
+                                Placement
+                            </option>
+
+                            <option>
+                                Training
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Location *</label>
+
+                        <input
+                        type="text"
+                        id="location"
+                        required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Eligibility -->
+
+            <div class="card">
+
+                <h2>Eligibility Criteria</h2>
+
+                <div class="grid">
+
+                    <div class="field">
+
+                        <label>Department *</label>
+
+                        <select id="department" required>
+
+                            <option value="">Select</option>
+
+                            <option>CSE</option>
+
+                            <option>IT</option>
+
+                            <option>ECE</option>
+
+                            <option>EEE</option>
+
+                            <option>ME</option>
+
+                            <option>CE</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Year *</label>
+
+                        <select id="year" required>
+
+                            <option value="">Select</option>
+
+                            <option value="1">1st</option>
+
+                            <option value="2">2nd</option>
+
+                            <option value="3">3rd</option>
+
+                            <option value="4">4th</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Minimum CGPA *</label>
+
+                        <input
+                        type="number"
+                        step="0.1"
+                        min="0"
+                        max="10"
+                        id="minimumCgpa"
+                        required>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>Deadline *</label>
+
+                        <input
+                        type="date"
+                        id="deadline"
+                        required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Description -->
+
+            <div class="card">
+
+                <h2>Description</h2>
+
+                <textarea
+                id="description"
+                rows="8"
+                placeholder="Describe the opportunity..."
+                required></textarea>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="buttons">
+
+                <button
+                type="button"
+                class="clear-btn">
+
+                    Clear
+
+                </button>
+
+                <button
+                type="button"
+                class="preview-btn">
+
+                    Preview Eligibility
+
+                </button>
+
+                <button
+                type="button"
+                class="draft-btn">
+
+                    Save Draft
+
+                </button>
+
+                <button
+                type="submit"
+                class="publish-btn">
+
+                    Publish Opportunity
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+</div>
+
+<script src="../js/create-opportunity.js"></script>
+
+</body>
+
+</html>

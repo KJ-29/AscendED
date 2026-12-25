@@ -1,0 +1,15 @@
+com\ascended\entity\Application.class
+com\ascended\entity\Opportunity.class
+com\ascended\AscendedApplication.class
+com\ascended\entity\Student.class
+com\ascended\controller\StudentController.class
+com\ascended\service\ApplicationService.class
+com\ascended\controller\OpportunityController.class
+com\ascended\service\StudentService.class
+com\ascended\repository\StudentRepository.class
+com\ascended\repository\OpportunityRepository.class
+com\ascended\entity\Announcement.class
+com\ascended\service\OpportunityService.class
+com\ascended\controller\ApplicationController.class
+com\ascended\controller\HomeController.class
+com\ascended\repository\ApplicationRepository.class
